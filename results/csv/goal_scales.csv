@@ -1,0 +1,4 @@
+property,unit,goal_scale_sigma,parent_mean,parent_sd
+Tg,K,15.567,467.2,55.0
+Egc,eV,0.15637,3.844,0.519
+Eea,eV,0.10425,2.033,0.362

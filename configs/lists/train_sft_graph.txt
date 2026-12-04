@@ -1,0 +1,3 @@
+train/train_sft.py --seed 0
+train/train_sft.py --seed 1
+train/train_sft.py --seed 2

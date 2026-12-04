@@ -1,0 +1,9 @@
+eval/run_baselines_live.py random 2
+eval/run_baselines_live.py random 3
+eval/run_baselines_live.py random n
+eval/run_baselines_live.py ga 2
+eval/run_baselines_live.py ga 3
+eval/run_baselines_live.py bo 2
+eval/run_baselines_live.py bo 3
+eval/run_baselines_live.py ga n --hp_json configs/baseline_hp_kn_lib$KWW_FRAGSET.json --out_name baselines_tuned
+eval/run_baselines_live.py bo n --hp_json configs/baseline_hp_kn_lib$KWW_FRAGSET.json --out_name baselines_tuned

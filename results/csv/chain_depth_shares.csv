@@ -1,0 +1,81 @@
+fragment_library,method_id,method,chain_depth_edits,share_of_first_solving_structures,share_of_queried_structures,success_at_40
+19,graph_sft,"Graph editor, SFT",1,0.422,0.3002,0.6616
+19,graph_sft,"Graph editor, SFT",2,0.3383,0.352,0.6616
+19,graph_sft,"Graph editor, SFT",3,0.1423,0.1856,0.6616
+19,graph_sft,"Graph editor, SFT",4+,0.0974,0.1622,0.6616
+19,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",1,0.3875,0.2627,0.6573
+19,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",2,0.3351,0.3584,0.6573
+19,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",3,0.1565,0.2135,0.6573
+19,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",4+,0.121,0.1654,0.6573
+19,qwen_sft,"Qwen3-1.7B editor, SFT",1,0.4276,0.2943,0.6668
+19,qwen_sft,"Qwen3-1.7B editor, SFT",2,0.3418,0.3526,0.6668
+19,qwen_sft,"Qwen3-1.7B editor, SFT",3,0.133,0.1921,0.6668
+19,qwen_sft,"Qwen3-1.7B editor, SFT",4+,0.0976,0.161,0.6668
+19,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",1,0.402,0.2723,0.6617
+19,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",2,0.3502,0.3631,0.6617
+19,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",3,0.1457,0.209,0.6617
+19,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",4+,0.1021,0.1557,0.6617
+19,graph_dsft,"Graph editor, SFT + long-chain training",1,0.4166,0.2882,0.6707
+19,graph_dsft,"Graph editor, SFT + long-chain training",2,0.3326,0.3655,0.6707
+19,graph_dsft,"Graph editor, SFT + long-chain training",3,0.1413,0.1896,0.6707
+19,graph_dsft,"Graph editor, SFT + long-chain training",4+,0.1096,0.1567,0.6707
+19,graph_drl,"Graph editor, long-chain + two-oracle RL",1,0.3901,0.2843,0.6596
+19,graph_drl,"Graph editor, long-chain + two-oracle RL",2,0.3304,0.3682,0.6596
+19,graph_drl,"Graph editor, long-chain + two-oracle RL",3,0.1519,0.204,0.6596
+19,graph_drl,"Graph editor, long-chain + two-oracle RL",4+,0.1276,0.1435,0.6596
+19,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",1,0.4147,0.2855,0.6729
+19,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",2,0.3443,0.3656,0.6729
+19,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",3,0.1389,0.1942,0.6729
+19,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",4+,0.102,0.1547,0.6729
+19,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",1,0.4061,0.2981,0.6667
+19,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",2,0.3439,0.3743,0.6667
+19,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",3,0.1451,0.1954,0.6667
+19,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",4+,0.1049,0.1322,0.6667
+19,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",1,0.4256,0.3008,0.6623
+19,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",2,0.3343,0.353,0.6623
+19,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",3,0.1389,0.1851,0.6623
+19,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",4+,0.1012,0.1611,0.6623
+19,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",1,0.426,0.2949,0.6646
+19,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",2,0.3383,0.3525,0.6646
+19,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",3,0.1388,0.1912,0.6646
+19,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",4+,0.0969,0.1615,0.6646
+40,graph_sft,"Graph editor, SFT",1,0.4237,0.3367,0.7379
+40,graph_sft,"Graph editor, SFT",2,0.3404,0.3333,0.7379
+40,graph_sft,"Graph editor, SFT",3,0.1431,0.1753,0.7379
+40,graph_sft,"Graph editor, SFT",4+,0.0928,0.1547,0.7379
+40,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",1,0.3898,0.2681,0.7401
+40,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",2,0.353,0.3663,0.7401
+40,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",3,0.158,0.2114,0.7401
+40,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",4+,0.0992,0.1541,0.7401
+40,qwen_sft,"Qwen3-1.7B editor, SFT",1,0.4339,0.3269,0.7462
+40,qwen_sft,"Qwen3-1.7B editor, SFT",2,0.3369,0.3295,0.7462
+40,qwen_sft,"Qwen3-1.7B editor, SFT",3,0.1411,0.183,0.7462
+40,qwen_sft,"Qwen3-1.7B editor, SFT",4+,0.0881,0.1606,0.7462
+40,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",1,0.4176,0.2838,0.7432
+40,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",2,0.3394,0.3551,0.7432
+40,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",3,0.15,0.2017,0.7432
+40,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",4+,0.0929,0.1594,0.7432
+40,graph_dsft,"Graph editor, SFT + long-chain training",1,0.4241,0.3325,0.7519
+40,graph_dsft,"Graph editor, SFT + long-chain training",2,0.3453,0.3538,0.7519
+40,graph_dsft,"Graph editor, SFT + long-chain training",3,0.1365,0.1741,0.7519
+40,graph_dsft,"Graph editor, SFT + long-chain training",4+,0.094,0.1396,0.7519
+40,graph_drl,"Graph editor, long-chain + two-oracle RL",1,0.3987,0.3036,0.7436
+40,graph_drl,"Graph editor, long-chain + two-oracle RL",2,0.3451,0.3808,0.7436
+40,graph_drl,"Graph editor, long-chain + two-oracle RL",3,0.1557,0.1929,0.7436
+40,graph_drl,"Graph editor, long-chain + two-oracle RL",4+,0.1005,0.1227,0.7436
+40,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",1,0.4245,0.3282,0.7575
+40,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",2,0.3404,0.355,0.7575
+40,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",3,0.1425,0.1782,0.7575
+40,qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",4+,0.0926,0.1386,0.7575
+40,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",1,0.4126,0.3164,0.7526
+40,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",2,0.3434,0.3723,0.7526
+40,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",3,0.1507,0.1866,0.7526
+40,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",4+,0.0933,0.1247,0.7526
+40,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",1,0.4443,0.3482,0.7417
+40,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",2,0.3402,0.3316,0.7417
+40,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",3,0.1346,0.1698,0.7417
+40,graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",4+,0.0809,0.1505,0.7417
+40,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",1,0.4386,0.332,0.7448
+40,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",2,0.3377,0.332,0.7448
+40,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",3,0.1387,0.1784,0.7448
+40,qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",4+,0.0849,0.1575,0.7448

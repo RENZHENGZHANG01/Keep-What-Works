@@ -1,0 +1,32 @@
+\documentclass[border=0pt]{standalone}
+\input{common.tex}
+\begin{document}
+\begin{tikzpicture}
+\useasboundingbox (0,0) rectangle (3.25,2.2);
+% three oracle rows
+\node[box,minimum width=0.78in,minimum height=0.3in,draw=ink,line width=.9pt] (m) at (0.42,2.0) {\textbf{main} $o$};
+\node[box,minimum width=0.78in,minimum height=0.3in,dash pattern=on 2.2pt off 1.6pt] (p) at (0.42,1.6) {\textbf{partner} $o^{A}$};
+\node[box,minimum width=0.78in,minimum height=0.3in,dash pattern=on .6pt off 1.6pt,line width=.9pt,draw=ink] (a) at (0.42,1.2) {\textbf{audit} $o'$};
+\node[anchor=west,align=left] at (0.88,2.0) {defines success; labels the edit trees;\\its values are fed back to the editor};
+\node[anchor=west,align=left] at (0.88,1.6) {enters the reward of reinforcement\\learning; never used to evaluate};
+\node[anchor=west,align=left] at (0.88,1.2) {held out of training; used only to\\audit a result (robust success)};
+% number line
+\draw[line width=.5pt,draw=ink2] (0.1,0.52) -- (3.15,0.52);
+\node[anchor=west,font=\fontsize{6.2}{7}\selectfont,text=ink2] at (0.1,0.7) {property value};
+% window
+\draw[qb,line width=.9pt,fill=white] (1.85,0.43) rectangle (2.6,0.61);
+\node[text=qb,anchor=south west] at (2.46,0.63) {window $[l,u]$};
+% parent
+\fill[ink] (0.55,0.52) circle (0.03);
+\node[anchor=north] at (0.55,0.45) {$o(x_0)$};
+% main prediction (inside window)
+\fill[qb] (2.1,0.52) circle (0.04);
+\node[anchor=north,text=qb] at (2.1,0.45) {$o(x)$};
+% transported audit
+\draw[ink,line width=.9pt,fill=white] (2.38,0.52) +(-0.035,-0.035) rectangle +(0.035,0.035);
+\draw[-{Stealth[length=3pt,width=2.4pt]},line width=.8pt,draw=ink,dash pattern=on .6pt off 1.6pt] (0.6,0.52) .. controls (0.9,0.98) and (2.0,0.98) .. (2.33,0.57);
+\node[anchor=south,text=ink,font=\fontsize{6.2}{7}\selectfont] at (1.45,0.9) {$o'(x)-o'(x_0)$};
+\node[anchor=north,align=center,text=ink] at (2.86,0.45) {transported\\audit};
+\node[anchor=north,align=left,font=\fontsize{6.4}{7.4}\selectfont] at (0.05,0.2) {};
+\node[anchor=north west,align=left,text=ink2] at (0.05,0.24) {robust success: $o(x)$ and $o(x_0)+o'(x)-o'(x_0)$ both in the window};
+\end{tikzpicture}\end{document}

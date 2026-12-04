@@ -1,0 +1,22 @@
+{
+ "ga": {
+  "P": 3,
+  "p_two": 0.5,
+  "p_cx": 0.0,
+  "p_mut": 0.5
+ },
+ "bo_ps": {
+  "w1": 1.0,
+  "w2": 3.0,
+  "l1": 8.0,
+  "l2": 64.0,
+  "sf2": 0.25,
+  "noise": 0.01,
+  "n0": 2
+ },
+ "_validation_objective": {
+  "ga": 0.4308333333333333,
+  "bo": 0.49333333333333335
+ },
+ "_note": "hyper-parameters of the search baselines for edit cap K=n, selected on 300 validation tasks (eval/tune_baselines.py): highest mean success@B over B in {5,10,20,50}"
+}

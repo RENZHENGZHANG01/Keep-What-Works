@@ -1,0 +1,10 @@
+method_id,method,main_success_at_2,main_success_at_5,main_success_at_20,main_success_at_40,robust_success_at_2,robust_success_at_5,robust_success_at_20,robust_success_at_40
+random,Random,0.109,0.206,0.355,0.429,0.052,0.103,0.218,0.279
+gat,Genetic algorithm,0.1,0.209,0.46,0.581,0.049,0.111,0.292,0.388
+bot,Bayesian optimisation,0.109,0.259,0.582,0.678,0.052,0.138,0.368,0.462
+graph_sft,"Graph editor, SFT",0.486,0.626,0.712,0.738,0.225,0.334,0.488,0.548
+graph_dsft,"Graph editor, + long-chain training",0.51,0.653,0.728,0.752,0.248,0.372,0.525,0.575
+graph_drl,"Graph editor, + two-oracle RL",0.477,0.641,0.721,0.744,0.279,0.428,0.565,0.599
+qwen_sft,"Qwen3-1.7B editor, SFT",0.507,0.648,0.723,0.746,0.241,0.346,0.49,0.55
+qwen_dsft,"Qwen3-1.7B editor, + long-chain training",0.511,0.661,0.734,0.757,0.247,0.371,0.527,0.577
+qwen_drl,"Qwen3-1.7B editor, + two-oracle RL",0.497,0.655,0.735,0.753,0.273,0.418,0.554,0.595

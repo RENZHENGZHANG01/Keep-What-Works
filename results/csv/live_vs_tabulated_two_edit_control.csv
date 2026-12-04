@@ -1,0 +1,17 @@
+editor,budget,tabulated_success,live_success_edit_cap_2,difference
+graph SFT,2,0.49,0.491,0.001
+graph SFT,5,0.563,0.561,-0.002
+graph SFT,20,0.652,0.647,-0.005
+graph SFT,50,0.677,0.678,0.001
+graph two-oracle RL,2,0.48,0.478,-0.002
+graph two-oracle RL,5,0.575,0.573,-0.002
+graph two-oracle RL,20,0.643,0.65,0.007
+graph two-oracle RL,50,0.65,0.664,0.014
+Qwen3-1.7B SFT,2,0.511,0.511,0.0
+Qwen3-1.7B SFT,5,0.572,0.571,-0.001
+Qwen3-1.7B SFT,20,0.657,0.653,-0.004
+Qwen3-1.7B SFT,50,0.682,0.68,-0.002
+Qwen3-1.7B two-oracle RL,2,0.505,0.504,-0.001
+Qwen3-1.7B two-oracle RL,5,0.592,0.593,0.001
+Qwen3-1.7B two-oracle RL,20,0.653,0.659,0.006
+Qwen3-1.7B two-oracle RL,50,0.659,0.668,0.009

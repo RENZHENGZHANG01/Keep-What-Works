@@ -1,0 +1,6 @@
+train/long_chain/train_ei.py graph 0 2
+train/long_chain/train_ei.py graph 1 2
+train/long_chain/train_ei.py graph 2 2
+train/long_chain/train_ei.py qwen 0 2
+train/long_chain/train_ei.py qwen 1 2
+train/long_chain/train_ei.py qwen 2 2

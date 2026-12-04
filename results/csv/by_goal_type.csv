@@ -1,0 +1,121 @@
+requested_properties,n_tasks,method_id,method,oracle,budget,success,ci_lo,ci_hi
+Tg+Egc,1048,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,5,0.6578,0.6307,0.6824
+Tg+Egc,1048,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,20,0.7223,0.6937,0.7485
+Tg+Egc,1048,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,40,0.7385,0.7091,0.7652
+Tg+Egc,1048,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,5,0.4447,0.4134,0.4727
+Tg+Egc,1048,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,20,0.5642,0.5321,0.5949
+Tg+Egc,1048,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,40,0.5992,0.5671,0.6305
+Tg+Egc,1048,graph_drl,"Graph editor, long-chain + two-oracle RL",main,5,0.6441,0.615,0.6723
+Tg+Egc,1048,graph_drl,"Graph editor, long-chain + two-oracle RL",main,20,0.7128,0.6838,0.7407
+Tg+Egc,1048,graph_drl,"Graph editor, long-chain + two-oracle RL",main,40,0.7319,0.703,0.7591
+Tg+Egc,1048,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,5,0.4628,0.4332,0.4892
+Tg+Egc,1048,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,20,0.5779,0.547,0.6066
+Tg+Egc,1048,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,40,0.6043,0.5748,0.6328
+Tg+Egc,1048,bot,Bayesian optimisation,main,5,0.2929,0.2677,0.3219
+Tg+Egc,1048,bot,Bayesian optimisation,main,20,0.5802,0.5493,0.6088
+Tg+Egc,1048,bot,Bayesian optimisation,main,40,0.6594,0.6295,0.6888
+Tg+Egc,1048,bot,Bayesian optimisation,robust,5,0.1584,0.1371,0.1809
+Tg+Egc,1048,bot,Bayesian optimisation,robust,20,0.375,0.3487,0.4057
+Tg+Egc,1048,bot,Bayesian optimisation,robust,40,0.459,0.4306,0.4903
+Tg+Egc,1048,gat,Genetic algorithm,main,5,0.2452,0.2201,0.2712
+Tg+Egc,1048,gat,Genetic algorithm,main,20,0.4905,0.4576,0.5258
+Tg+Egc,1048,gat,Genetic algorithm,main,40,0.5916,0.5605,0.6211
+Tg+Egc,1048,gat,Genetic algorithm,robust,5,0.1422,0.1208,0.1633
+Tg+Egc,1048,gat,Genetic algorithm,robust,20,0.3235,0.295,0.354
+Tg+Egc,1048,gat,Genetic algorithm,robust,40,0.4122,0.381,0.4441
+Tg+Egc,1048,random,Random search,main,5,0.2443,0.2201,0.2703
+Tg+Egc,1048,random,Random search,main,20,0.3884,0.3603,0.4206
+Tg+Egc,1048,random,Random search,main,40,0.4571,0.4292,0.4853
+Tg+Egc,1048,random,Random search,robust,5,0.1193,0.1008,0.1398
+Tg+Egc,1048,random,Random search,robust,20,0.2319,0.2095,0.2582
+Tg+Egc,1048,random,Random search,robust,40,0.2939,0.2667,0.3223
+Tg+Egc+Eea,966,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,5,0.4972,0.4693,0.529
+Tg+Egc+Eea,966,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,20,0.5977,0.5674,0.6308
+Tg+Egc+Eea,966,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,40,0.6246,0.594,0.6581
+Tg+Egc+Eea,966,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,5,0.2605,0.2361,0.2861
+Tg+Egc+Eea,966,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,20,0.3854,0.3567,0.4136
+Tg+Egc+Eea,966,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,40,0.4327,0.4019,0.4623
+Tg+Egc+Eea,966,graph_drl,"Graph editor, long-chain + two-oracle RL",main,5,0.4748,0.4449,0.5056
+Tg+Egc+Eea,966,graph_drl,"Graph editor, long-chain + two-oracle RL",main,20,0.5776,0.5483,0.6091
+Tg+Egc+Eea,966,graph_drl,"Graph editor, long-chain + two-oracle RL",main,40,0.6139,0.582,0.6459
+Tg+Egc+Eea,966,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,5,0.2633,0.2382,0.2894
+Tg+Egc+Eea,966,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,20,0.3951,0.3663,0.4244
+Tg+Egc+Eea,966,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,40,0.4362,0.4047,0.4662
+Tg+Egc+Eea,966,bot,Bayesian optimisation,main,5,0.119,0.098,0.139
+Tg+Egc+Eea,966,bot,Bayesian optimisation,main,20,0.4172,0.3871,0.4491
+Tg+Egc+Eea,966,bot,Bayesian optimisation,main,40,0.5373,0.5039,0.571
+Tg+Egc+Eea,966,bot,Bayesian optimisation,robust,5,0.0538,0.0412,0.0678
+Tg+Egc+Eea,966,bot,Bayesian optimisation,robust,20,0.2164,0.1911,0.2424
+Tg+Egc+Eea,966,bot,Bayesian optimisation,robust,40,0.2961,0.2677,0.3274
+Tg+Egc+Eea,966,gat,Genetic algorithm,main,5,0.1211,0.0982,0.1425
+Tg+Egc+Eea,966,gat,Genetic algorithm,main,20,0.3023,0.274,0.334
+Tg+Egc+Eea,966,gat,Genetic algorithm,main,40,0.4234,0.39,0.4553
+Tg+Egc+Eea,966,gat,Genetic algorithm,robust,5,0.06,0.0458,0.0738
+Tg+Egc+Eea,966,gat,Genetic algorithm,robust,20,0.1615,0.1383,0.1848
+Tg+Egc+Eea,966,gat,Genetic algorithm,robust,40,0.2267,0.2017,0.2535
+Tg+Egc+Eea,966,random,Random search,main,5,0.0901,0.0744,0.108
+Tg+Egc+Eea,966,random,Random search,main,20,0.1977,0.1756,0.2219
+Tg+Egc+Eea,966,random,Random search,main,40,0.2598,0.2332,0.286
+Tg+Egc+Eea,966,random,Random search,robust,5,0.0383,0.0272,0.0493
+Tg+Egc+Eea,966,random,Random search,robust,20,0.1004,0.0813,0.1187
+Tg+Egc+Eea,966,random,Random search,robust,40,0.1398,0.1193,0.1614
+Tg+Eea,996,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,5,0.7289,0.7033,0.7521
+Tg+Eea,996,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,20,0.8153,0.7919,0.8372
+Tg+Eea,996,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,40,0.828,0.804,0.8494
+Tg+Eea,996,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,5,0.4793,0.4538,0.509
+Tg+Eea,996,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,20,0.6359,0.6103,0.6625
+Tg+Eea,996,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,40,0.671,0.6447,0.6973
+Tg+Eea,996,graph_drl,"Graph editor, long-chain + two-oracle RL",main,5,0.7246,0.6971,0.7475
+Tg+Eea,996,graph_drl,"Graph editor, long-chain + two-oracle RL",main,20,0.8005,0.7763,0.8221
+Tg+Eea,996,graph_drl,"Graph editor, long-chain + two-oracle RL",main,40,0.8199,0.7972,0.8417
+Tg+Eea,996,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,5,0.497,0.4701,0.5242
+Tg+Eea,996,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,20,0.6399,0.6145,0.666
+Tg+Eea,996,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,40,0.673,0.6475,0.6976
+Tg+Eea,996,bot,Bayesian optimisation,main,5,0.3092,0.28,0.3392
+Tg+Eea,996,bot,Bayesian optimisation,main,20,0.6757,0.6487,0.7048
+Tg+Eea,996,bot,Bayesian optimisation,main,40,0.762,0.7368,0.7874
+Tg+Eea,996,bot,Bayesian optimisation,robust,5,0.1727,0.1483,0.1974
+Tg+Eea,996,bot,Bayesian optimisation,robust,20,0.4528,0.422,0.4831
+Tg+Eea,996,bot,Bayesian optimisation,robust,40,0.5492,0.5193,0.5797
+Tg+Eea,996,gat,Genetic algorithm,main,5,0.2319,0.2044,0.2623
+Tg+Eea,996,gat,Genetic algorithm,main,20,0.5221,0.49,0.5552
+Tg+Eea,996,gat,Genetic algorithm,main,40,0.6546,0.6263,0.6877
+Tg+Eea,996,gat,Genetic algorithm,robust,5,0.1275,0.1069,0.1527
+Tg+Eea,996,gat,Genetic algorithm,robust,20,0.3373,0.3074,0.3695
+Tg+Eea,996,gat,Genetic algorithm,robust,40,0.4408,0.4114,0.4736
+Tg+Eea,996,random,Random search,main,5,0.24,0.2148,0.2672
+Tg+Eea,996,random,Random search,main,20,0.4137,0.3793,0.4434
+Tg+Eea,996,random,Random search,main,40,0.506,0.4735,0.5362
+Tg+Eea,996,random,Random search,robust,5,0.1285,0.1084,0.1489
+Tg+Eea,996,random,Random search,robust,20,0.2691,0.2413,0.2967
+Tg+Eea,996,random,Random search,robust,40,0.3494,0.3196,0.3808
+Egc+Eea,990,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,5,0.7303,0.7027,0.7571
+Egc+Eea,990,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,20,0.8007,0.7732,0.8271
+Egc+Eea,990,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,40,0.8165,0.7896,0.8407
+Egc+Eea,990,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,5,0.4825,0.455,0.5096
+Egc+Eea,990,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,20,0.6266,0.5997,0.6587
+Egc+Eea,990,qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,40,0.671,0.6428,0.6992
+Egc+Eea,990,graph_drl,"Graph editor, long-chain + two-oracle RL",main,5,0.7152,0.6885,0.7429
+Egc+Eea,990,graph_drl,"Graph editor, long-chain + two-oracle RL",main,20,0.7875,0.7607,0.8132
+Egc+Eea,990,graph_drl,"Graph editor, long-chain + two-oracle RL",main,40,0.8057,0.7796,0.8303
+Egc+Eea,990,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,5,0.4825,0.455,0.5094
+Egc+Eea,990,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,20,0.6407,0.6154,0.6695
+Egc+Eea,990,graph_drl,"Graph editor, long-chain + two-oracle RL",robust,40,0.6758,0.6486,0.7046
+Egc+Eea,990,bot,Bayesian optimisation,main,5,0.3091,0.2807,0.3397
+Egc+Eea,990,bot,Bayesian optimisation,main,20,0.6515,0.6191,0.6827
+Egc+Eea,990,bot,Bayesian optimisation,main,40,0.7495,0.7198,0.7777
+Egc+Eea,990,bot,Bayesian optimisation,robust,5,0.1616,0.1384,0.1862
+Egc+Eea,990,bot,Bayesian optimisation,robust,20,0.4242,0.3967,0.4545
+Egc+Eea,990,bot,Bayesian optimisation,robust,40,0.5374,0.5073,0.568
+Egc+Eea,990,gat,Genetic algorithm,main,5,0.2323,0.2071,0.2594
+Egc+Eea,990,gat,Genetic algorithm,main,20,0.5192,0.4899,0.5514
+Egc+Eea,990,gat,Genetic algorithm,main,40,0.6475,0.6184,0.6798
+Egc+Eea,990,gat,Genetic algorithm,robust,5,0.1111,0.0924,0.1326
+Egc+Eea,990,gat,Genetic algorithm,robust,20,0.3424,0.3145,0.3744
+Egc+Eea,990,gat,Genetic algorithm,robust,40,0.4646,0.4346,0.4948
+Egc+Eea,990,random,Random search,main,5,0.2455,0.2178,0.2747
+Egc+Eea,990,random,Random search,main,20,0.4141,0.3851,0.4465
+Egc+Eea,990,random,Random search,main,40,0.4879,0.4555,0.5216
+Egc+Eea,990,random,Random search,robust,5,0.1253,0.1056,0.1468
+Egc+Eea,990,random,Random search,robust,20,0.2677,0.2427,0.2944
+Egc+Eea,990,random,Random search,robust,40,0.3293,0.3001,0.3588

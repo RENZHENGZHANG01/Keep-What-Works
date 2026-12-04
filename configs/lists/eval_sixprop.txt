@@ -1,0 +1,15 @@
+eval/run_editor_live.py graph_sft 0 n --B 40
+eval/run_editor_live.py graph_sft 1 n --B 40
+eval/run_editor_live.py graph_sft 2 n --B 40
+eval/run_editor_live.py graph_rl 0 n --B 40
+eval/run_editor_live.py graph_rl 1 n --B 40
+eval/run_editor_live.py graph_rl 2 n --B 40
+eval/run_editor_live.py qwen_sft 0 n --B 40
+eval/run_editor_live.py qwen_sft 1 n --B 40
+eval/run_editor_live.py qwen_sft 2 n --B 40
+eval/run_editor_live.py qwen_rl 0 n --B 40
+eval/run_editor_live.py qwen_rl 1 n --B 40
+eval/run_editor_live.py qwen_rl 2 n --B 40
+eval/run_baselines_live.py random n --B 40
+eval/run_baselines_live.py ga n --B 40 --hp_json configs/baseline_hp_kn_lib40.json --out_name baselines_tuned
+eval/run_baselines_live.py bo n --B 40 --hp_json configs/baseline_hp_kn_lib40.json --out_name baselines_tuned

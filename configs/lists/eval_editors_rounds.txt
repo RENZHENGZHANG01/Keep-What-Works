@@ -1,0 +1,4 @@
+eval/run_editor_live.py graph_dsft_r1 0 n
+eval/run_editor_live.py qwen_dsft_r1 0 n
+eval/run_editor_live.py graph_dsft_r2 0 n
+eval/run_editor_live.py qwen_dsft_r2 0 n

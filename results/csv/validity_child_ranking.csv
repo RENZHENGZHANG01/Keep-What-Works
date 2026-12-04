@@ -1,0 +1,7 @@
+ranker,share_of_tasks_top_ranked_child_moves_Tg_in_measured_direction,ci_lo,ci_hi
+Random child,0.444,,
+"Graph editor, SFT",0.546,0.529,0.561
+"Graph editor, two-oracle RL",0.569,0.555,0.585
+"Oracle ranking, all children queried",0.583,0.57,0.595
+"Qwen3-1.7B editor, SFT",0.632,0.618,0.647
+"Qwen3-1.7B editor, two-oracle RL",0.643,0.629,0.657

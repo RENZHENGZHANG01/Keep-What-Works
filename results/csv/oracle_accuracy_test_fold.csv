@@ -1,0 +1,10 @@
+oracle,property,unit,static_mae,change_mae,change_mae_if_predicting_no_change,tg_change_r2
+partner (transformer A),Tg,K,4.08,7.57,51.3,0.974
+partner (transformer A),Egc,eV,0.0324,0.0505,0.478,
+partner (transformer A),Eea,eV,0.0258,0.0458,0.322,
+audit (transformer B),Tg,K,4.11,6.6,51.3,0.980
+audit (transformer B),Egc,eV,0.0322,0.0542,0.478,
+audit (transformer B),Eea,eV,0.0258,0.0448,0.322,
+"main (polyBERT, 3 heads)",Tg,K,2.33,3.98,51.3,0.993
+"main (polyBERT, 3 heads)",Egc,eV,0.0139,0.0227,0.478,
+"main (polyBERT, 3 heads)",Eea,eV,0.0104,0.0201,0.322,

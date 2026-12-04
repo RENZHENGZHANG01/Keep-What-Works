@@ -1,0 +1,7 @@
+numpy==2.2.6
+scipy==1.15.3
+pyarrow==20.0.0
+rdkit==2025.9.6
+torch==2.6.0
+transformers==4.56.2
+peft==0.17.1

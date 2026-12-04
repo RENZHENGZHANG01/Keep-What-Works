@@ -1,0 +1,4 @@
+property,n_pairs,pearson_r_predicted_vs_measured_change,share_with_predicted_sign
+"Tg (measured, PolyInfo)",14167,0.821,0.822
+band gap (DFT),6289,0.834,0.875
+electron affinity (DFT),12056,0.696,0.8

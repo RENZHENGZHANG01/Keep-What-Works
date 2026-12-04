@@ -1,0 +1,3 @@
+train/train_rl_qwen.py --seed 0
+train/train_rl_qwen.py --seed 1
+train/train_rl_qwen.py --seed 2

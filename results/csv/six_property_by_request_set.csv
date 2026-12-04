@@ -1,0 +1,50 @@
+requested_properties,n_tasks,method_id,method,mean_success_over_budgets_2_5_20_40
+Tg+Egc+CED,578,graph_sft,"Graph editor, SFT",0.463
+Tg+Egc+CED,578,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.464
+Tg+Egc+CED,578,qwen_sft,"Qwen3-1.7B editor, SFT",0.49
+Tg+Egc+CED,578,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.491
+Tg+Egc+CED,578,random,Random search,0.151
+Tg+Egc+CED,578,ga,Genetic algorithm,0.228
+Tg+Egc+CED,578,bo,Bayesian optimisation,0.292
+Egc+Eea+rho,542,graph_sft,"Graph editor, SFT",0.471
+Egc+Eea+rho,542,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.482
+Egc+Eea+rho,542,qwen_sft,"Qwen3-1.7B editor, SFT",0.498
+Egc+Eea+rho,542,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.486
+Egc+Eea+rho,542,random,Random search,0.125
+Egc+Eea+rho,542,ga,Genetic algorithm,0.196
+Egc+Eea+rho,542,bo,Bayesian optimisation,0.263
+Egc+Td+CED,608,graph_sft,"Graph editor, SFT",0.47
+Egc+Td+CED,608,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.477
+Egc+Td+CED,608,qwen_sft,"Qwen3-1.7B editor, SFT",0.501
+Egc+Td+CED,608,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.484
+Egc+Td+CED,608,random,Random search,0.136
+Egc+Td+CED,608,ga,Genetic algorithm,0.225
+Egc+Td+CED,608,bo,Bayesian optimisation,0.28
+Egc+rho,543,graph_sft,"Graph editor, SFT",0.642
+Egc+rho,543,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.652
+Egc+rho,543,qwen_sft,"Qwen3-1.7B editor, SFT",0.654
+Egc+rho,543,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.666
+Egc+rho,543,random,Random search,0.252
+Egc+rho,543,ga,Genetic algorithm,0.347
+Egc+rho,543,bo,Bayesian optimisation,0.386
+Eea+Td+CED,565,graph_sft,"Graph editor, SFT",0.385
+Eea+Td+CED,565,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.392
+Eea+Td+CED,565,qwen_sft,"Qwen3-1.7B editor, SFT",0.401
+Eea+Td+CED,565,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.405
+Eea+Td+CED,565,random,Random search,0.146
+Eea+Td+CED,565,ga,Genetic algorithm,0.196
+Eea+Td+CED,565,bo,Bayesian optimisation,0.237
+Eea+rho+CED,572,graph_sft,"Graph editor, SFT",0.419
+Eea+rho+CED,572,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.422
+Eea+rho+CED,572,qwen_sft,"Qwen3-1.7B editor, SFT",0.428
+Eea+rho+CED,572,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.429
+Eea+rho+CED,572,random,Random search,0.143
+Eea+rho+CED,572,ga,Genetic algorithm,0.198
+Eea+rho+CED,572,bo,Bayesian optimisation,0.262
+Td+CED,592,graph_sft,"Graph editor, SFT",0.69
+Td+CED,592,graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",0.697
+Td+CED,592,qwen_sft,"Qwen3-1.7B editor, SFT",0.716
+Td+CED,592,qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",0.707
+Td+CED,592,random,Random search,0.328
+Td+CED,592,ga,Genetic algorithm,0.38
+Td+CED,592,bo,Bayesian optimisation,0.475

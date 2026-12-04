@@ -1,0 +1,1201 @@
+method_id,method,oracle,budget,success,ci_lo,ci_hi
+graph_sft,"Graph editor, SFT",main,1,0.2821,0.2693,0.2961
+graph_sft,"Graph editor, SFT",main,2,0.4862,0.4704,0.5013
+graph_sft,"Graph editor, SFT",main,3,0.5674,0.553,0.5819
+graph_sft,"Graph editor, SFT",main,4,0.6054,0.5908,0.6202
+graph_sft,"Graph editor, SFT",main,5,0.6256,0.6116,0.64
+graph_sft,"Graph editor, SFT",main,6,0.6411,0.6274,0.6556
+graph_sft,"Graph editor, SFT",main,7,0.6512,0.6372,0.6663
+graph_sft,"Graph editor, SFT",main,8,0.6616,0.6478,0.6766
+graph_sft,"Graph editor, SFT",main,9,0.6692,0.6553,0.6839
+graph_sft,"Graph editor, SFT",main,10,0.6758,0.6618,0.6909
+graph_sft,"Graph editor, SFT",main,11,0.6808,0.6664,0.6954
+graph_sft,"Graph editor, SFT",main,12,0.685,0.671,0.6995
+graph_sft,"Graph editor, SFT",main,13,0.6888,0.6746,0.7032
+graph_sft,"Graph editor, SFT",main,14,0.6932,0.6789,0.7073
+graph_sft,"Graph editor, SFT",main,15,0.6974,0.6829,0.7114
+graph_sft,"Graph editor, SFT",main,16,0.7012,0.6866,0.7149
+graph_sft,"Graph editor, SFT",main,17,0.7036,0.6894,0.7176
+graph_sft,"Graph editor, SFT",main,18,0.707,0.6932,0.7203
+graph_sft,"Graph editor, SFT",main,19,0.7099,0.6958,0.7235
+graph_sft,"Graph editor, SFT",main,20,0.7122,0.6981,0.7258
+graph_sft,"Graph editor, SFT",main,21,0.7144,0.7002,0.7281
+graph_sft,"Graph editor, SFT",main,22,0.7166,0.7025,0.7305
+graph_sft,"Graph editor, SFT",main,23,0.7186,0.7044,0.7326
+graph_sft,"Graph editor, SFT",main,24,0.7198,0.7054,0.7335
+graph_sft,"Graph editor, SFT",main,25,0.7216,0.7071,0.7352
+graph_sft,"Graph editor, SFT",main,26,0.7236,0.7091,0.7373
+graph_sft,"Graph editor, SFT",main,27,0.7249,0.7104,0.7387
+graph_sft,"Graph editor, SFT",main,28,0.726,0.7116,0.74
+graph_sft,"Graph editor, SFT",main,29,0.7272,0.713,0.741
+graph_sft,"Graph editor, SFT",main,30,0.7285,0.7142,0.7424
+graph_sft,"Graph editor, SFT",main,31,0.7297,0.7151,0.7434
+graph_sft,"Graph editor, SFT",main,32,0.7304,0.7154,0.744
+graph_sft,"Graph editor, SFT",main,33,0.7315,0.7168,0.7452
+graph_sft,"Graph editor, SFT",main,34,0.7332,0.7185,0.7471
+graph_sft,"Graph editor, SFT",main,35,0.7341,0.7191,0.7481
+graph_sft,"Graph editor, SFT",main,36,0.7348,0.7201,0.7491
+graph_sft,"Graph editor, SFT",main,37,0.7361,0.7214,0.7505
+graph_sft,"Graph editor, SFT",main,38,0.7366,0.7219,0.7509
+graph_sft,"Graph editor, SFT",main,39,0.7373,0.7224,0.7516
+graph_sft,"Graph editor, SFT",main,40,0.7379,0.7231,0.7525
+graph_sft,"Graph editor, SFT",robust,1,0.1358,0.1262,0.1455
+graph_sft,"Graph editor, SFT",robust,2,0.2252,0.2132,0.2375
+graph_sft,"Graph editor, SFT",robust,3,0.2795,0.267,0.2914
+graph_sft,"Graph editor, SFT",robust,4,0.3124,0.2997,0.3251
+graph_sft,"Graph editor, SFT",robust,5,0.3341,0.3204,0.3475
+graph_sft,"Graph editor, SFT",robust,6,0.3568,0.343,0.3714
+graph_sft,"Graph editor, SFT",robust,7,0.3739,0.3598,0.3889
+graph_sft,"Graph editor, SFT",robust,8,0.39,0.376,0.4048
+graph_sft,"Graph editor, SFT",robust,9,0.4034,0.389,0.4182
+graph_sft,"Graph editor, SFT",robust,10,0.4152,0.4008,0.4305
+graph_sft,"Graph editor, SFT",robust,11,0.4252,0.4112,0.4402
+graph_sft,"Graph editor, SFT",robust,12,0.4346,0.4207,0.45
+graph_sft,"Graph editor, SFT",robust,13,0.4434,0.4295,0.4593
+graph_sft,"Graph editor, SFT",robust,14,0.4511,0.4374,0.4662
+graph_sft,"Graph editor, SFT",robust,15,0.4578,0.4443,0.4729
+graph_sft,"Graph editor, SFT",robust,16,0.4653,0.452,0.4807
+graph_sft,"Graph editor, SFT",robust,17,0.4722,0.4587,0.4875
+graph_sft,"Graph editor, SFT",robust,18,0.4782,0.4645,0.494
+graph_sft,"Graph editor, SFT",robust,19,0.4829,0.4692,0.4986
+graph_sft,"Graph editor, SFT",robust,20,0.4878,0.4741,0.5032
+graph_sft,"Graph editor, SFT",robust,21,0.4918,0.4782,0.5071
+graph_sft,"Graph editor, SFT",robust,22,0.4958,0.482,0.5112
+graph_sft,"Graph editor, SFT",robust,23,0.4999,0.4864,0.515
+graph_sft,"Graph editor, SFT",robust,24,0.5042,0.4905,0.5193
+graph_sft,"Graph editor, SFT",robust,25,0.5078,0.4939,0.5231
+graph_sft,"Graph editor, SFT",robust,26,0.5117,0.4977,0.5268
+graph_sft,"Graph editor, SFT",robust,27,0.5155,0.5017,0.5308
+graph_sft,"Graph editor, SFT",robust,28,0.5192,0.5052,0.5341
+graph_sft,"Graph editor, SFT",robust,29,0.5216,0.5075,0.5365
+graph_sft,"Graph editor, SFT",robust,30,0.5251,0.5107,0.54
+graph_sft,"Graph editor, SFT",robust,31,0.5273,0.5125,0.5425
+graph_sft,"Graph editor, SFT",robust,32,0.5301,0.5156,0.5452
+graph_sft,"Graph editor, SFT",robust,33,0.5327,0.5177,0.548
+graph_sft,"Graph editor, SFT",robust,34,0.5353,0.5211,0.5505
+graph_sft,"Graph editor, SFT",robust,35,0.538,0.5235,0.5529
+graph_sft,"Graph editor, SFT",robust,36,0.5398,0.5252,0.5548
+graph_sft,"Graph editor, SFT",robust,37,0.5428,0.5278,0.5578
+graph_sft,"Graph editor, SFT",robust,38,0.5452,0.5303,0.5603
+graph_sft,"Graph editor, SFT",robust,39,0.5473,0.5323,0.5623
+graph_sft,"Graph editor, SFT",robust,40,0.5483,0.5333,0.5635
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,1,0.2602,0.2481,0.2731
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,2,0.4757,0.4594,0.4915
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,3,0.5716,0.5562,0.5874
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,4,0.6121,0.5963,0.6271
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,5,0.636,0.6202,0.6512
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,6,0.6517,0.6354,0.6664
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,7,0.664,0.6484,0.6789
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,8,0.6757,0.6598,0.6904
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,9,0.6839,0.6679,0.699
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,10,0.6898,0.674,0.7044
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,11,0.6952,0.6796,0.7099
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,12,0.7008,0.6854,0.7156
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,13,0.7052,0.6895,0.7198
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,14,0.7094,0.6937,0.7242
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,15,0.7118,0.6961,0.7264
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,16,0.715,0.6997,0.7296
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,17,0.7172,0.7017,0.7318
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,18,0.7194,0.7037,0.7339
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,19,0.7212,0.7058,0.7358
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,20,0.7232,0.7082,0.7378
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,21,0.7245,0.7094,0.7392
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,22,0.7261,0.7109,0.7408
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,23,0.7276,0.7125,0.7422
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,24,0.7285,0.7135,0.743
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,25,0.7296,0.7145,0.744
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,26,0.7302,0.715,0.7446
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,27,0.7312,0.7162,0.7455
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,28,0.7318,0.7166,0.7461
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,29,0.7332,0.7178,0.7475
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,30,0.734,0.7188,0.7482
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,31,0.7344,0.7193,0.7485
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,32,0.7352,0.72,0.7493
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,33,0.7358,0.7205,0.7499
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,34,0.7367,0.7213,0.7507
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,35,0.7376,0.7223,0.7519
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,36,0.7383,0.7232,0.7526
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,37,0.7389,0.7236,0.7534
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,38,0.7394,0.724,0.754
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,39,0.7398,0.7245,0.7544
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",main,40,0.7401,0.7248,0.7545
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,1,0.1582,0.1477,0.1686
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,2,0.2849,0.2712,0.2985
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,3,0.3578,0.3435,0.371
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,4,0.4019,0.3877,0.4155
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,5,0.433,0.4191,0.4473
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,6,0.4586,0.4437,0.4732
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,7,0.4776,0.4623,0.4924
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,8,0.4932,0.4785,0.5083
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,9,0.5042,0.4898,0.5195
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,10,0.5142,0.4996,0.5288
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,11,0.5232,0.5078,0.5376
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,12,0.531,0.5155,0.5461
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,13,0.5367,0.5214,0.5518
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,14,0.5419,0.5265,0.5568
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,15,0.5461,0.5303,0.5619
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,16,0.5512,0.5353,0.5669
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,17,0.5561,0.5401,0.5716
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,18,0.5605,0.5448,0.576
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,19,0.5652,0.549,0.5807
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,20,0.5678,0.552,0.5834
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,21,0.5697,0.554,0.5851
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,22,0.5719,0.5564,0.5875
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,23,0.574,0.5586,0.5895
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,24,0.5759,0.5607,0.5918
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,25,0.5778,0.5625,0.5938
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,26,0.5796,0.5644,0.5955
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,27,0.5811,0.5658,0.597
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,28,0.5826,0.5675,0.5985
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,29,0.5846,0.5696,0.6003
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,30,0.5863,0.5714,0.602
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,31,0.588,0.573,0.6035
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,32,0.5896,0.5745,0.6052
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,33,0.5908,0.5756,0.6064
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,34,0.5918,0.5766,0.6074
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,35,0.5925,0.5773,0.6083
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,36,0.5938,0.5788,0.6095
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,37,0.5953,0.5802,0.6107
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,38,0.5968,0.5817,0.612
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,39,0.5973,0.5824,0.6124
+graph_rl,"Graph editor, SFT + two-oracle RL (two-edit chains)",robust,40,0.5982,0.5833,0.6134
+qwen_sft,"Qwen3-1.7B editor, SFT",main,1,0.295,0.2811,0.3083
+qwen_sft,"Qwen3-1.7B editor, SFT",main,2,0.5066,0.4911,0.522
+qwen_sft,"Qwen3-1.7B editor, SFT",main,3,0.593,0.5782,0.6078
+qwen_sft,"Qwen3-1.7B editor, SFT",main,4,0.6293,0.6152,0.6445
+qwen_sft,"Qwen3-1.7B editor, SFT",main,5,0.648,0.6337,0.6624
+qwen_sft,"Qwen3-1.7B editor, SFT",main,6,0.6611,0.6468,0.6761
+qwen_sft,"Qwen3-1.7B editor, SFT",main,7,0.6708,0.6561,0.6865
+qwen_sft,"Qwen3-1.7B editor, SFT",main,8,0.6792,0.664,0.6947
+qwen_sft,"Qwen3-1.7B editor, SFT",main,9,0.6853,0.6703,0.7006
+qwen_sft,"Qwen3-1.7B editor, SFT",main,10,0.6908,0.676,0.7064
+qwen_sft,"Qwen3-1.7B editor, SFT",main,11,0.6959,0.6817,0.7125
+qwen_sft,"Qwen3-1.7B editor, SFT",main,12,0.7004,0.6864,0.7168
+qwen_sft,"Qwen3-1.7B editor, SFT",main,13,0.7038,0.6897,0.7202
+qwen_sft,"Qwen3-1.7B editor, SFT",main,14,0.707,0.6929,0.7231
+qwen_sft,"Qwen3-1.7B editor, SFT",main,15,0.711,0.6966,0.7268
+qwen_sft,"Qwen3-1.7B editor, SFT",main,16,0.713,0.6986,0.7285
+qwen_sft,"Qwen3-1.7B editor, SFT",main,17,0.7153,0.7011,0.7309
+qwen_sft,"Qwen3-1.7B editor, SFT",main,18,0.7181,0.704,0.7337
+qwen_sft,"Qwen3-1.7B editor, SFT",main,19,0.7209,0.7067,0.7362
+qwen_sft,"Qwen3-1.7B editor, SFT",main,20,0.7226,0.7081,0.7379
+qwen_sft,"Qwen3-1.7B editor, SFT",main,21,0.7248,0.7102,0.7401
+qwen_sft,"Qwen3-1.7B editor, SFT",main,22,0.7267,0.7123,0.7416
+qwen_sft,"Qwen3-1.7B editor, SFT",main,23,0.7278,0.7134,0.7428
+qwen_sft,"Qwen3-1.7B editor, SFT",main,24,0.7291,0.7145,0.744
+qwen_sft,"Qwen3-1.7B editor, SFT",main,25,0.7308,0.7163,0.7457
+qwen_sft,"Qwen3-1.7B editor, SFT",main,26,0.7325,0.7178,0.7475
+qwen_sft,"Qwen3-1.7B editor, SFT",main,27,0.7337,0.719,0.7488
+qwen_sft,"Qwen3-1.7B editor, SFT",main,28,0.735,0.7201,0.7501
+qwen_sft,"Qwen3-1.7B editor, SFT",main,29,0.736,0.721,0.7508
+qwen_sft,"Qwen3-1.7B editor, SFT",main,30,0.7371,0.7222,0.7524
+qwen_sft,"Qwen3-1.7B editor, SFT",main,31,0.7384,0.7236,0.7533
+qwen_sft,"Qwen3-1.7B editor, SFT",main,32,0.7394,0.7245,0.7543
+qwen_sft,"Qwen3-1.7B editor, SFT",main,33,0.7402,0.7255,0.755
+qwen_sft,"Qwen3-1.7B editor, SFT",main,34,0.7409,0.726,0.7555
+qwen_sft,"Qwen3-1.7B editor, SFT",main,35,0.7421,0.7271,0.7564
+qwen_sft,"Qwen3-1.7B editor, SFT",main,36,0.7427,0.7277,0.7571
+qwen_sft,"Qwen3-1.7B editor, SFT",main,37,0.7436,0.7288,0.7578
+qwen_sft,"Qwen3-1.7B editor, SFT",main,38,0.7444,0.7296,0.7585
+qwen_sft,"Qwen3-1.7B editor, SFT",main,39,0.7452,0.7304,0.7592
+qwen_sft,"Qwen3-1.7B editor, SFT",main,40,0.7462,0.7316,0.7601
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,1,0.1447,0.1345,0.1543
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,2,0.2412,0.2293,0.254
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,3,0.2927,0.2801,0.3063
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,4,0.3231,0.31,0.3368
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,5,0.3464,0.3332,0.3603
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,6,0.366,0.3532,0.3801
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,7,0.3838,0.3712,0.3983
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,8,0.3992,0.3865,0.4139
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,9,0.4112,0.3985,0.4258
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,10,0.4223,0.409,0.4369
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,11,0.4319,0.419,0.4467
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,12,0.4411,0.428,0.4556
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,13,0.4482,0.4346,0.4625
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,14,0.4566,0.4427,0.4715
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,15,0.463,0.4489,0.4779
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,16,0.4668,0.4529,0.4815
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,17,0.4726,0.4582,0.4868
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,18,0.4794,0.4647,0.4935
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,19,0.4847,0.4706,0.4994
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,20,0.49,0.476,0.5049
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,21,0.4948,0.4806,0.5098
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,22,0.4992,0.4847,0.5144
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,23,0.503,0.4885,0.5182
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,24,0.5068,0.4921,0.5217
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,25,0.5102,0.4954,0.5253
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,26,0.5135,0.4985,0.5283
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,27,0.5168,0.502,0.532
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,28,0.5198,0.5053,0.535
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,29,0.5226,0.5081,0.538
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,30,0.5258,0.5111,0.5413
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,31,0.5288,0.5142,0.5446
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,32,0.5317,0.517,0.5476
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,33,0.534,0.519,0.5498
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,34,0.5365,0.5219,0.5526
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,35,0.5392,0.5248,0.555
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,36,0.5411,0.527,0.5568
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,37,0.5432,0.529,0.5592
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,38,0.5456,0.5312,0.5619
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,39,0.5471,0.5328,0.5633
+qwen_sft,"Qwen3-1.7B editor, SFT",robust,40,0.5496,0.5354,0.566
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,1,0.2835,0.2709,0.297
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,2,0.4985,0.484,0.5132
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,3,0.5885,0.5734,0.6035
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,4,0.6302,0.6145,0.6456
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,5,0.6528,0.6375,0.6677
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,6,0.6686,0.6538,0.683
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,7,0.68,0.6642,0.6951
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,8,0.6886,0.6731,0.7033
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,9,0.6952,0.6797,0.7103
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,10,0.7018,0.6864,0.7171
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,11,0.7058,0.6903,0.7206
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,12,0.7089,0.6935,0.7239
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,13,0.7127,0.6975,0.7277
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,14,0.7163,0.7011,0.7312
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,15,0.7186,0.7035,0.7331
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,16,0.7207,0.706,0.7351
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,17,0.723,0.7085,0.7375
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,18,0.7248,0.7103,0.7392
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,19,0.7262,0.7115,0.7407
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,20,0.7272,0.7127,0.7417
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,21,0.7284,0.714,0.7431
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,22,0.7299,0.7152,0.7443
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,23,0.7315,0.7166,0.7459
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,24,0.7328,0.7179,0.7472
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,25,0.7341,0.7192,0.7482
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,26,0.7348,0.7199,0.7493
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,27,0.7362,0.7211,0.7508
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,28,0.7367,0.7217,0.7511
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,29,0.7374,0.7222,0.7517
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,30,0.7385,0.7233,0.753
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,31,0.7388,0.7239,0.7532
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,32,0.7392,0.7242,0.7536
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,33,0.7397,0.7245,0.754
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,34,0.7402,0.7249,0.7545
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,35,0.7407,0.7253,0.7549
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,36,0.7413,0.7261,0.7555
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,37,0.7418,0.7265,0.7561
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,38,0.7424,0.7271,0.7566
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,39,0.743,0.7277,0.757
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",main,40,0.7432,0.7279,0.7573
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,1,0.1558,0.1449,0.1669
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,2,0.2758,0.2627,0.2893
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,3,0.3428,0.3283,0.3572
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,4,0.3858,0.3711,0.4008
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,5,0.4145,0.3997,0.429
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,6,0.4382,0.4238,0.4531
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,7,0.4584,0.4443,0.4739
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,8,0.4722,0.4577,0.4874
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,9,0.4848,0.47,0.5008
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,10,0.4958,0.4811,0.5113
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,11,0.5058,0.4914,0.5216
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,12,0.5136,0.4989,0.5294
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,13,0.5208,0.5061,0.5366
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,14,0.5257,0.5106,0.5413
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,15,0.5304,0.5155,0.5464
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,16,0.5351,0.52,0.5512
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,17,0.5389,0.5237,0.555
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,18,0.5428,0.5275,0.5587
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,19,0.5458,0.5303,0.5616
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,20,0.549,0.5336,0.565
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,21,0.5519,0.5365,0.5677
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,22,0.5546,0.5393,0.5704
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,23,0.5565,0.541,0.5723
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,24,0.5593,0.5437,0.5752
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,25,0.5622,0.5468,0.578
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,26,0.5638,0.5485,0.5798
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,27,0.5659,0.5507,0.582
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,28,0.5678,0.5527,0.5837
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,29,0.5692,0.5538,0.585
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,30,0.5714,0.5558,0.5876
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,31,0.5725,0.5567,0.5888
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,32,0.5746,0.5588,0.5907
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,33,0.5753,0.5596,0.5913
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,34,0.5768,0.5614,0.593
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,35,0.5779,0.5623,0.5938
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,36,0.5792,0.5634,0.5953
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,37,0.58,0.5642,0.5962
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,38,0.5811,0.5652,0.5969
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,39,0.5821,0.5662,0.598
+qwen_rl,"Qwen3-1.7B editor, SFT + two-oracle RL (two-edit chains)",robust,40,0.5828,0.5669,0.5988
+graph_dsft,"Graph editor, SFT + long-chain training",main,1,0.2923,0.2805,0.3061
+graph_dsft,"Graph editor, SFT + long-chain training",main,2,0.5104,0.4954,0.5254
+graph_dsft,"Graph editor, SFT + long-chain training",main,3,0.5918,0.5764,0.6061
+graph_dsft,"Graph editor, SFT + long-chain training",main,4,0.6338,0.619,0.6486
+graph_dsft,"Graph editor, SFT + long-chain training",main,5,0.6526,0.6379,0.6677
+graph_dsft,"Graph editor, SFT + long-chain training",main,6,0.6652,0.6509,0.6802
+graph_dsft,"Graph editor, SFT + long-chain training",main,7,0.6749,0.6605,0.6902
+graph_dsft,"Graph editor, SFT + long-chain training",main,8,0.6843,0.6697,0.6995
+graph_dsft,"Graph editor, SFT + long-chain training",main,9,0.6915,0.6764,0.7072
+graph_dsft,"Graph editor, SFT + long-chain training",main,10,0.6968,0.6816,0.7122
+graph_dsft,"Graph editor, SFT + long-chain training",main,11,0.7008,0.6858,0.7167
+graph_dsft,"Graph editor, SFT + long-chain training",main,12,0.7044,0.6891,0.7203
+graph_dsft,"Graph editor, SFT + long-chain training",main,13,0.7075,0.6925,0.723
+graph_dsft,"Graph editor, SFT + long-chain training",main,14,0.7119,0.6971,0.7275
+graph_dsft,"Graph editor, SFT + long-chain training",main,15,0.7152,0.7002,0.7305
+graph_dsft,"Graph editor, SFT + long-chain training",main,16,0.7186,0.7034,0.7341
+graph_dsft,"Graph editor, SFT + long-chain training",main,17,0.7212,0.706,0.7363
+graph_dsft,"Graph editor, SFT + long-chain training",main,18,0.7237,0.7088,0.739
+graph_dsft,"Graph editor, SFT + long-chain training",main,19,0.7261,0.7107,0.741
+graph_dsft,"Graph editor, SFT + long-chain training",main,20,0.7283,0.7134,0.743
+graph_dsft,"Graph editor, SFT + long-chain training",main,21,0.7299,0.7149,0.7445
+graph_dsft,"Graph editor, SFT + long-chain training",main,22,0.7314,0.7165,0.7464
+graph_dsft,"Graph editor, SFT + long-chain training",main,23,0.7332,0.7182,0.748
+graph_dsft,"Graph editor, SFT + long-chain training",main,24,0.7349,0.7197,0.7494
+graph_dsft,"Graph editor, SFT + long-chain training",main,25,0.7369,0.7218,0.7514
+graph_dsft,"Graph editor, SFT + long-chain training",main,26,0.7384,0.7238,0.7525
+graph_dsft,"Graph editor, SFT + long-chain training",main,27,0.7398,0.7251,0.7538
+graph_dsft,"Graph editor, SFT + long-chain training",main,28,0.7418,0.7272,0.756
+graph_dsft,"Graph editor, SFT + long-chain training",main,29,0.7428,0.7281,0.7571
+graph_dsft,"Graph editor, SFT + long-chain training",main,30,0.7437,0.7286,0.7576
+graph_dsft,"Graph editor, SFT + long-chain training",main,31,0.7448,0.7299,0.7588
+graph_dsft,"Graph editor, SFT + long-chain training",main,32,0.7461,0.7311,0.7598
+graph_dsft,"Graph editor, SFT + long-chain training",main,33,0.7468,0.7317,0.7606
+graph_dsft,"Graph editor, SFT + long-chain training",main,34,0.7478,0.7328,0.7615
+graph_dsft,"Graph editor, SFT + long-chain training",main,35,0.7485,0.7334,0.7623
+graph_dsft,"Graph editor, SFT + long-chain training",main,36,0.7491,0.7343,0.7631
+graph_dsft,"Graph editor, SFT + long-chain training",main,37,0.7497,0.7347,0.7636
+graph_dsft,"Graph editor, SFT + long-chain training",main,38,0.7502,0.7353,0.7643
+graph_dsft,"Graph editor, SFT + long-chain training",main,39,0.7512,0.7364,0.7653
+graph_dsft,"Graph editor, SFT + long-chain training",main,40,0.7519,0.7373,0.7658
+graph_dsft,"Graph editor, SFT + long-chain training",robust,1,0.1466,0.1371,0.1569
+graph_dsft,"Graph editor, SFT + long-chain training",robust,2,0.2478,0.2348,0.2602
+graph_dsft,"Graph editor, SFT + long-chain training",robust,3,0.3032,0.2904,0.3163
+graph_dsft,"Graph editor, SFT + long-chain training",robust,4,0.3419,0.3292,0.3552
+graph_dsft,"Graph editor, SFT + long-chain training",robust,5,0.3719,0.3582,0.3859
+graph_dsft,"Graph editor, SFT + long-chain training",robust,6,0.3924,0.3793,0.406
+graph_dsft,"Graph editor, SFT + long-chain training",robust,7,0.4129,0.3993,0.4264
+graph_dsft,"Graph editor, SFT + long-chain training",robust,8,0.4306,0.4164,0.4447
+graph_dsft,"Graph editor, SFT + long-chain training",robust,9,0.4459,0.4315,0.4601
+graph_dsft,"Graph editor, SFT + long-chain training",robust,10,0.4582,0.4439,0.4732
+graph_dsft,"Graph editor, SFT + long-chain training",robust,11,0.4688,0.4538,0.4836
+graph_dsft,"Graph editor, SFT + long-chain training",robust,12,0.4786,0.4649,0.4935
+graph_dsft,"Graph editor, SFT + long-chain training",robust,13,0.4867,0.4726,0.5013
+graph_dsft,"Graph editor, SFT + long-chain training",robust,14,0.4938,0.4794,0.5085
+graph_dsft,"Graph editor, SFT + long-chain training",robust,15,0.5003,0.4863,0.515
+graph_dsft,"Graph editor, SFT + long-chain training",robust,16,0.5068,0.4935,0.5214
+graph_dsft,"Graph editor, SFT + long-chain training",robust,17,0.5114,0.4978,0.5263
+graph_dsft,"Graph editor, SFT + long-chain training",robust,18,0.5168,0.503,0.5317
+graph_dsft,"Graph editor, SFT + long-chain training",robust,19,0.5209,0.5072,0.5358
+graph_dsft,"Graph editor, SFT + long-chain training",robust,20,0.5252,0.5112,0.5402
+graph_dsft,"Graph editor, SFT + long-chain training",robust,21,0.5295,0.5158,0.5445
+graph_dsft,"Graph editor, SFT + long-chain training",robust,22,0.532,0.5185,0.5471
+graph_dsft,"Graph editor, SFT + long-chain training",robust,23,0.5362,0.5223,0.5511
+graph_dsft,"Graph editor, SFT + long-chain training",robust,24,0.5395,0.526,0.5547
+graph_dsft,"Graph editor, SFT + long-chain training",robust,25,0.542,0.5282,0.557
+graph_dsft,"Graph editor, SFT + long-chain training",robust,26,0.5451,0.5313,0.56
+graph_dsft,"Graph editor, SFT + long-chain training",robust,27,0.5474,0.5337,0.5623
+graph_dsft,"Graph editor, SFT + long-chain training",robust,28,0.5503,0.5367,0.5652
+graph_dsft,"Graph editor, SFT + long-chain training",robust,29,0.5528,0.539,0.5677
+graph_dsft,"Graph editor, SFT + long-chain training",robust,30,0.5548,0.5411,0.5698
+graph_dsft,"Graph editor, SFT + long-chain training",robust,31,0.5586,0.5445,0.5739
+graph_dsft,"Graph editor, SFT + long-chain training",robust,32,0.5608,0.5466,0.5761
+graph_dsft,"Graph editor, SFT + long-chain training",robust,33,0.562,0.548,0.5772
+graph_dsft,"Graph editor, SFT + long-chain training",robust,34,0.5639,0.55,0.5793
+graph_dsft,"Graph editor, SFT + long-chain training",robust,35,0.566,0.5518,0.5812
+graph_dsft,"Graph editor, SFT + long-chain training",robust,36,0.5682,0.5543,0.5835
+graph_dsft,"Graph editor, SFT + long-chain training",robust,37,0.5696,0.5553,0.5851
+graph_dsft,"Graph editor, SFT + long-chain training",robust,38,0.571,0.557,0.5865
+graph_dsft,"Graph editor, SFT + long-chain training",robust,39,0.5732,0.5588,0.5884
+graph_dsft,"Graph editor, SFT + long-chain training",robust,40,0.5748,0.5605,0.5901
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,1,0.2678,0.2559,0.2804
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,2,0.477,0.461,0.4929
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,3,0.5716,0.5551,0.5856
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,4,0.6172,0.6013,0.6317
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,5,0.6408,0.6252,0.6548
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,6,0.6554,0.6397,0.6698
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,7,0.6658,0.6498,0.6801
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,8,0.6748,0.6583,0.6891
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,9,0.6833,0.6674,0.6978
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,10,0.6892,0.6736,0.7036
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,11,0.695,0.6794,0.7095
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,12,0.6992,0.6838,0.7137
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,13,0.7026,0.6873,0.7171
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,14,0.706,0.6905,0.7203
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,15,0.7101,0.6949,0.7244
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,16,0.7129,0.6976,0.7271
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,17,0.7153,0.6999,0.7299
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,18,0.7174,0.7021,0.7322
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,19,0.7188,0.7034,0.7335
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,20,0.7205,0.705,0.7356
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,21,0.7228,0.7078,0.7377
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,22,0.7256,0.7106,0.7405
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,23,0.7268,0.7117,0.7416
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,24,0.7282,0.7132,0.7426
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,25,0.7298,0.7146,0.7447
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,26,0.7317,0.7168,0.7468
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,27,0.7331,0.7183,0.7482
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,28,0.7342,0.7196,0.7491
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,29,0.7353,0.7209,0.7503
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,30,0.7367,0.722,0.7515
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,31,0.7371,0.7224,0.7519
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,32,0.7383,0.7238,0.7533
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,33,0.7387,0.724,0.7536
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,34,0.7398,0.725,0.7549
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,35,0.7407,0.7256,0.7555
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,36,0.741,0.7259,0.756
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,37,0.7416,0.7263,0.7563
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,38,0.7422,0.727,0.7568
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,39,0.7428,0.7275,0.7574
+graph_drl,"Graph editor, long-chain + two-oracle RL",main,40,0.7436,0.7287,0.7579
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,1,0.1568,0.1464,0.1673
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,2,0.2785,0.2653,0.2923
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,3,0.3486,0.3345,0.3619
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,4,0.3956,0.3818,0.4094
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,5,0.428,0.4144,0.4428
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,6,0.4542,0.4397,0.4693
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,7,0.474,0.4599,0.4893
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,8,0.4867,0.4722,0.5014
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,9,0.5001,0.4856,0.516
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,10,0.5112,0.4967,0.5268
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,11,0.5205,0.5066,0.5359
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,12,0.5268,0.5126,0.5425
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,13,0.5341,0.5195,0.5496
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,14,0.5411,0.5265,0.5562
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,15,0.5458,0.5314,0.5609
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,16,0.5498,0.535,0.5648
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,17,0.554,0.5393,0.5693
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,18,0.558,0.5437,0.5732
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,19,0.5612,0.5466,0.5764
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,20,0.5648,0.5505,0.5797
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,21,0.5672,0.5528,0.5824
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,22,0.5711,0.5565,0.5864
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,23,0.5737,0.559,0.5892
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,24,0.5757,0.5609,0.5909
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,25,0.5781,0.5634,0.593
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,26,0.5798,0.5651,0.5948
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,27,0.5821,0.5677,0.5971
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,28,0.5835,0.569,0.5985
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,29,0.5853,0.5707,0.6003
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,30,0.587,0.5726,0.6026
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,31,0.5883,0.5738,0.6036
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,32,0.5893,0.575,0.6049
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,33,0.5903,0.5761,0.606
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,34,0.5916,0.5771,0.6073
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,35,0.5932,0.579,0.609
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,36,0.5942,0.5797,0.6102
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,37,0.5957,0.5812,0.6117
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,38,0.5966,0.582,0.6127
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,39,0.5973,0.5828,0.6136
+graph_drl,"Graph editor, long-chain + two-oracle RL",robust,40,0.5985,0.5838,0.615
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,1,0.2938,0.2794,0.3072
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,2,0.5112,0.4953,0.5263
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,3,0.598,0.583,0.6124
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,4,0.6412,0.6266,0.6563
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,5,0.661,0.647,0.676
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,6,0.6755,0.6611,0.6901
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,7,0.6845,0.6704,0.6997
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,8,0.6935,0.6791,0.7089
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,9,0.6998,0.685,0.7153
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,10,0.7061,0.6905,0.7212
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,11,0.7105,0.6943,0.7258
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,12,0.7159,0.7002,0.7308
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,13,0.7182,0.7028,0.7328
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,14,0.7208,0.706,0.7356
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,15,0.7238,0.7086,0.7387
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,16,0.7261,0.711,0.741
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,17,0.7282,0.7132,0.7428
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,18,0.7305,0.716,0.745
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,19,0.7328,0.7186,0.7471
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,20,0.7342,0.7193,0.7483
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,21,0.7358,0.721,0.7502
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,22,0.7372,0.7221,0.7515
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,23,0.7386,0.7234,0.7529
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,24,0.7402,0.7247,0.7543
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,25,0.7412,0.7253,0.7552
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,26,0.7429,0.727,0.7571
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,27,0.744,0.7283,0.7583
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,28,0.7454,0.7299,0.7598
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,29,0.7465,0.7309,0.7607
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,30,0.7482,0.733,0.7624
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,31,0.7494,0.7343,0.7637
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,32,0.7503,0.7351,0.7647
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,33,0.7513,0.736,0.7655
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,34,0.7523,0.7369,0.7665
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,35,0.753,0.7374,0.767
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,36,0.7538,0.7381,0.7678
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,37,0.7548,0.7391,0.769
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,38,0.7555,0.7399,0.7696
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,39,0.7565,0.7409,0.7706
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",main,40,0.7575,0.742,0.7717
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,1,0.1425,0.1322,0.1525
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,2,0.2472,0.2338,0.2607
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,3,0.3068,0.292,0.3208
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,4,0.3462,0.3318,0.3599
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,5,0.3707,0.3566,0.3853
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,6,0.3967,0.3828,0.4129
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,7,0.4152,0.401,0.4306
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,8,0.4314,0.4172,0.4471
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,9,0.4452,0.4302,0.461
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,10,0.4583,0.4438,0.4743
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,11,0.4684,0.454,0.4848
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,12,0.4778,0.4635,0.4939
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,13,0.4842,0.4699,0.5001
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,14,0.4929,0.4789,0.509
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,15,0.4988,0.4848,0.5148
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,16,0.5048,0.4909,0.5204
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,17,0.5106,0.4969,0.5262
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,18,0.5168,0.503,0.5328
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,19,0.522,0.5078,0.538
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,20,0.5268,0.5122,0.5429
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,21,0.5307,0.516,0.5461
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,22,0.5342,0.5197,0.5505
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,23,0.5367,0.5222,0.5529
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,24,0.5399,0.5256,0.5559
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,25,0.5423,0.5277,0.5583
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,26,0.5448,0.5302,0.5606
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,27,0.5481,0.5334,0.5642
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,28,0.551,0.536,0.5676
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,29,0.5537,0.5384,0.57
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,30,0.5559,0.5406,0.5723
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,31,0.5578,0.5424,0.5743
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,32,0.5595,0.5447,0.5757
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,33,0.5622,0.5473,0.5786
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,34,0.5644,0.5495,0.5809
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,35,0.5663,0.5514,0.5824
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,36,0.5684,0.5529,0.5841
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,37,0.5698,0.5547,0.5857
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,38,0.5723,0.5571,0.5878
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,39,0.5746,0.5592,0.5901
+qwen_dsft,"Qwen3-1.7B editor, SFT + long-chain training",robust,40,0.5768,0.5614,0.5927
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,1,0.2822,0.2696,0.2954
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,2,0.4969,0.4822,0.5118
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,3,0.5874,0.5727,0.6024
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,4,0.6312,0.6154,0.6458
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,5,0.6547,0.639,0.6692
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,6,0.6719,0.6559,0.6869
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,7,0.6858,0.6697,0.7002
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,8,0.6952,0.6792,0.7098
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,9,0.7011,0.6853,0.7155
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,10,0.7072,0.691,0.7215
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,11,0.7114,0.6958,0.726
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,12,0.7158,0.7005,0.7301
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,13,0.7183,0.7034,0.7328
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,14,0.7204,0.705,0.7351
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,15,0.7238,0.7085,0.7386
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,16,0.7266,0.7115,0.7412
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,17,0.7283,0.7131,0.7429
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,18,0.7304,0.7153,0.7449
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,19,0.7335,0.7185,0.7477
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,20,0.7348,0.7198,0.7491
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,21,0.7367,0.7215,0.7508
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,22,0.7381,0.7231,0.752
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,23,0.7393,0.7243,0.7533
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,24,0.7403,0.7252,0.7544
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,25,0.7417,0.7264,0.7557
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,26,0.7429,0.7278,0.7569
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,27,0.7442,0.7291,0.7582
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,28,0.7451,0.7298,0.7589
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,29,0.7461,0.731,0.76
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,30,0.7469,0.7319,0.761
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,31,0.7478,0.7325,0.7617
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,32,0.7483,0.7331,0.7623
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,33,0.7492,0.7342,0.7631
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,34,0.7498,0.7347,0.7636
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,35,0.7503,0.7354,0.7642
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,36,0.7506,0.7356,0.7644
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,37,0.7513,0.7363,0.7651
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,38,0.7517,0.7366,0.7655
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,39,0.7521,0.737,0.7658
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",main,40,0.7526,0.7376,0.7663
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,1,0.1533,0.1425,0.1636
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,2,0.2728,0.2598,0.2865
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,3,0.3442,0.3303,0.3587
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,4,0.3876,0.3725,0.403
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,5,0.4182,0.4042,0.4348
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,6,0.4432,0.4288,0.4592
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,7,0.4625,0.4478,0.4788
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,8,0.4758,0.4606,0.4921
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,9,0.4887,0.474,0.5048
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,10,0.4982,0.4833,0.515
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,11,0.5082,0.4934,0.5245
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,12,0.5161,0.5012,0.5324
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,13,0.5228,0.508,0.5392
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,14,0.5282,0.513,0.5445
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,15,0.5344,0.5195,0.5502
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,16,0.5397,0.5248,0.556
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,17,0.544,0.5289,0.5603
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,18,0.5481,0.5329,0.5647
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,19,0.5512,0.5359,0.5674
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,20,0.5543,0.5394,0.5704
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,21,0.5583,0.5436,0.5739
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,22,0.5617,0.5466,0.5771
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,23,0.5643,0.5494,0.5799
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,24,0.5675,0.5527,0.5833
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,25,0.5702,0.5555,0.5862
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,26,0.5726,0.5577,0.5882
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,27,0.5748,0.5598,0.5905
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,28,0.5768,0.5618,0.5925
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,29,0.5796,0.5648,0.5952
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,30,0.5813,0.5662,0.5965
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,31,0.5833,0.5679,0.5984
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,32,0.5844,0.5691,0.5994
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,33,0.5863,0.5712,0.6016
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,34,0.5875,0.5722,0.6027
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,35,0.5888,0.5735,0.604
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,36,0.5901,0.5742,0.6055
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,37,0.5917,0.576,0.6069
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,38,0.5928,0.5773,0.6081
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,39,0.5939,0.5786,0.6094
+qwen_drl,"Qwen3-1.7B editor, long-chain + two-oracle RL",robust,40,0.5947,0.5793,0.6103
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,1,0.3032,0.2893,0.3179
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,2,0.5181,0.5012,0.5329
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,3,0.6002,0.5854,0.6154
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,4,0.6352,0.6195,0.6497
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,5,0.6518,0.6366,0.6664
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,6,0.6637,0.6489,0.6784
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,7,0.6698,0.6547,0.6845
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,8,0.6779,0.6629,0.6923
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,9,0.6827,0.6678,0.6966
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,10,0.6874,0.6724,0.7017
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,11,0.6913,0.6763,0.7056
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,12,0.6952,0.6804,0.7098
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,13,0.6989,0.684,0.7134
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,14,0.7021,0.6873,0.7171
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,15,0.7054,0.6905,0.72
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,16,0.7082,0.6934,0.7229
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,17,0.7103,0.6951,0.7249
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,18,0.7135,0.6983,0.7282
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,19,0.716,0.7006,0.7305
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,20,0.7181,0.7027,0.7326
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,21,0.7203,0.7046,0.7345
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,22,0.7216,0.7061,0.7359
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,23,0.7228,0.7074,0.7373
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,24,0.7248,0.7094,0.7391
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,25,0.7261,0.7108,0.7403
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,26,0.7272,0.7118,0.7415
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,27,0.7287,0.7133,0.7425
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,28,0.7301,0.715,0.7441
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,29,0.731,0.7159,0.7451
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,30,0.7317,0.7167,0.7457
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,31,0.7329,0.7182,0.7469
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,32,0.734,0.7194,0.7479
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,33,0.7352,0.7207,0.7491
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,34,0.7364,0.7218,0.7503
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,35,0.7374,0.7227,0.7513
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,36,0.7381,0.7234,0.7518
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,37,0.7389,0.7242,0.7525
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,38,0.7398,0.7253,0.7533
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,39,0.7408,0.7262,0.7543
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",main,40,0.7417,0.7274,0.7555
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,1,0.1496,0.1386,0.1603
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,2,0.2461,0.2329,0.2592
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,3,0.294,0.28,0.3083
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,4,0.3253,0.3111,0.3389
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,5,0.3486,0.3336,0.363
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,6,0.3677,0.3527,0.3821
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,7,0.3838,0.3687,0.3977
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,8,0.3997,0.3844,0.4137
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,9,0.411,0.3964,0.4255
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,10,0.4218,0.4072,0.437
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,11,0.4325,0.4183,0.4477
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,12,0.4421,0.4274,0.4577
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,13,0.4508,0.4358,0.4663
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,14,0.4594,0.4444,0.4748
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,15,0.4657,0.4505,0.481
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,16,0.4727,0.4575,0.4884
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,17,0.4782,0.4635,0.4944
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,18,0.4842,0.469,0.5005
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,19,0.4894,0.4745,0.5058
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,20,0.4935,0.4787,0.5098
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,21,0.4979,0.4831,0.5146
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,22,0.5019,0.4868,0.5185
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,23,0.5054,0.4908,0.5222
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,24,0.509,0.4945,0.5251
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,25,0.5127,0.4981,0.5287
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,26,0.5155,0.5011,0.5316
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,27,0.5194,0.5052,0.5356
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,28,0.5219,0.5078,0.5381
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,29,0.5247,0.5105,0.5412
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,30,0.5268,0.5125,0.5433
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,31,0.5304,0.516,0.5469
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,32,0.5326,0.5183,0.549
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,33,0.5347,0.5203,0.5512
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,34,0.537,0.5227,0.553
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,35,0.5385,0.5242,0.5546
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,36,0.5404,0.526,0.557
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,37,0.5432,0.5288,0.56
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,38,0.5452,0.531,0.5619
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,39,0.5467,0.5321,0.5631
+graph_c2,"Graph editor, SFT + extra epochs without chain data (control)",robust,40,0.5478,0.5334,0.5642
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,1,0.2989,0.2851,0.313
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,2,0.5132,0.4977,0.5288
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,3,0.5998,0.5858,0.6149
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,4,0.6372,0.6217,0.6519
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,5,0.6542,0.6393,0.6694
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,6,0.6678,0.6525,0.683
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,7,0.6758,0.6603,0.6912
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,8,0.6825,0.6669,0.6979
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,9,0.6876,0.6722,0.7031
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,10,0.6922,0.6769,0.7075
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,11,0.6976,0.6822,0.7129
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,12,0.7024,0.6872,0.7176
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,13,0.7063,0.6915,0.7216
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,14,0.7094,0.6947,0.7243
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,15,0.7127,0.6981,0.7272
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,16,0.7146,0.7,0.7291
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,17,0.7166,0.702,0.731
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,18,0.7194,0.7047,0.7342
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,19,0.7219,0.7067,0.7368
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,20,0.7238,0.7089,0.7387
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,21,0.7251,0.7103,0.74
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,22,0.7264,0.7114,0.7412
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,23,0.7277,0.7127,0.7425
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,24,0.7292,0.7143,0.7438
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,25,0.7306,0.7156,0.7448
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,26,0.7313,0.7163,0.7457
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,27,0.733,0.7177,0.7474
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,28,0.7338,0.7185,0.7481
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,29,0.7353,0.72,0.7498
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,30,0.7364,0.7212,0.7507
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,31,0.7372,0.7221,0.7514
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,32,0.7381,0.7229,0.7524
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,33,0.7389,0.724,0.753
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,34,0.7399,0.7249,0.7538
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,35,0.7407,0.7257,0.7545
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,36,0.7417,0.7267,0.7555
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,37,0.7423,0.7273,0.7562
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,38,0.7424,0.7275,0.7562
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,39,0.7438,0.7291,0.7581
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",main,40,0.7448,0.7298,0.7589
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,1,0.1482,0.1377,0.1581
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,2,0.2472,0.2349,0.2603
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,3,0.2978,0.2838,0.3117
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,4,0.3316,0.317,0.3462
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,5,0.3542,0.3396,0.3687
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,6,0.3752,0.3608,0.3902
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,7,0.3904,0.3762,0.4063
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,8,0.4038,0.3898,0.4191
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,9,0.4152,0.4013,0.4303
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,10,0.4256,0.4113,0.4409
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,11,0.437,0.4233,0.4525
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,12,0.4455,0.4311,0.4615
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,13,0.4527,0.4383,0.468
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,14,0.4592,0.4445,0.4745
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,15,0.4652,0.451,0.4806
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,16,0.4712,0.4574,0.4867
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,17,0.4761,0.4619,0.4917
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,18,0.4815,0.4677,0.4974
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,19,0.4873,0.4735,0.503
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,20,0.4918,0.4778,0.5071
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,21,0.4968,0.4823,0.512
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,22,0.5007,0.486,0.5162
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,23,0.5052,0.4912,0.521
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,24,0.5088,0.4945,0.525
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,25,0.5122,0.4978,0.5283
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,26,0.5153,0.501,0.5312
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,27,0.5181,0.5035,0.5342
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,28,0.5218,0.5072,0.5373
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,29,0.5246,0.51,0.5404
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,30,0.5271,0.5123,0.543
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,31,0.53,0.5152,0.546
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,32,0.5331,0.5184,0.5493
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,33,0.5362,0.5215,0.5523
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,34,0.5383,0.5235,0.5542
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,35,0.5404,0.5257,0.5567
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,36,0.5421,0.5272,0.5583
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,37,0.5446,0.5296,0.5608
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,38,0.5462,0.5311,0.5625
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,39,0.5482,0.5329,0.565
+qwen_c2,"Qwen3-1.7B editor, SFT + extra epochs without chain data (control)",robust,40,0.5501,0.5347,0.5665
+random,Random search,main,1,0.0605,0.0528,0.068
+random,Random search,main,2,0.109,0.0988,0.1189
+random,Random search,main,3,0.149,0.1378,0.1614
+random,Random search,main,4,0.181,0.17,0.1946
+random,Random search,main,5,0.2062,0.1938,0.2206
+random,Random search,main,6,0.227,0.2136,0.2409
+random,Random search,main,7,0.2422,0.2288,0.2568
+random,Random search,main,8,0.2572,0.2428,0.2714
+random,Random search,main,9,0.2725,0.2577,0.2866
+random,Random search,main,10,0.2835,0.2694,0.2974
+random,Random search,main,11,0.2918,0.2775,0.3066
+random,Random search,main,12,0.3012,0.2871,0.3169
+random,Random search,main,13,0.3115,0.2977,0.3275
+random,Random search,main,14,0.32,0.3058,0.3354
+random,Random search,main,15,0.326,0.3119,0.3418
+random,Random search,main,16,0.3362,0.3217,0.3524
+random,Random search,main,17,0.3408,0.3264,0.357
+random,Random search,main,18,0.3458,0.3315,0.3619
+random,Random search,main,19,0.3502,0.336,0.3664
+random,Random search,main,20,0.355,0.3409,0.3713
+random,Random search,main,21,0.3612,0.347,0.3775
+random,Random search,main,22,0.3682,0.3536,0.3842
+random,Random search,main,23,0.374,0.3596,0.3899
+random,Random search,main,24,0.3777,0.3631,0.3935
+random,Random search,main,25,0.3815,0.3664,0.3973
+random,Random search,main,26,0.3835,0.3681,0.3992
+random,Random search,main,27,0.3872,0.372,0.4028
+random,Random search,main,28,0.3908,0.3754,0.4066
+random,Random search,main,29,0.3938,0.3776,0.4101
+random,Random search,main,30,0.3965,0.3805,0.4126
+random,Random search,main,31,0.399,0.3832,0.4152
+random,Random search,main,32,0.4035,0.3884,0.419
+random,Random search,main,33,0.4098,0.3946,0.4254
+random,Random search,main,34,0.4135,0.398,0.429
+random,Random search,main,35,0.4175,0.4021,0.4335
+random,Random search,main,36,0.4202,0.4046,0.4363
+random,Random search,main,37,0.4225,0.4068,0.4385
+random,Random search,main,38,0.424,0.4084,0.4404
+random,Random search,main,39,0.4272,0.4117,0.4438
+random,Random search,main,40,0.4292,0.414,0.4461
+random,Random search,robust,1,0.0275,0.0225,0.033
+random,Random search,robust,2,0.0525,0.0455,0.0596
+random,Random search,robust,3,0.0722,0.0641,0.0803
+random,Random search,robust,4,0.0882,0.0794,0.097
+random,Random search,robust,5,0.1035,0.0939,0.1138
+random,Random search,robust,6,0.1188,0.1089,0.1295
+random,Random search,robust,7,0.1282,0.1182,0.1389
+random,Random search,robust,8,0.139,0.1281,0.1504
+random,Random search,robust,9,0.1502,0.1391,0.1625
+random,Random search,robust,10,0.1582,0.1476,0.17
+random,Random search,robust,11,0.1658,0.1552,0.1778
+random,Random search,robust,12,0.1725,0.1622,0.1853
+random,Random search,robust,13,0.1815,0.1705,0.1941
+random,Random search,robust,14,0.1862,0.1749,0.1982
+random,Random search,robust,15,0.1938,0.1821,0.2068
+random,Random search,robust,16,0.2008,0.1887,0.2138
+random,Random search,robust,17,0.2055,0.1936,0.219
+random,Random search,robust,18,0.2098,0.1976,0.2228
+random,Random search,robust,19,0.2135,0.2015,0.2269
+random,Random search,robust,20,0.2182,0.2055,0.2311
+random,Random search,robust,21,0.224,0.2112,0.2379
+random,Random search,robust,22,0.231,0.2178,0.2455
+random,Random search,robust,23,0.236,0.2228,0.2502
+random,Random search,robust,24,0.2392,0.2255,0.2537
+random,Random search,robust,25,0.2442,0.2309,0.2589
+random,Random search,robust,26,0.2462,0.2326,0.2602
+random,Random search,robust,27,0.2492,0.2354,0.2635
+random,Random search,robust,28,0.2527,0.2389,0.2665
+random,Random search,robust,29,0.2555,0.2414,0.2701
+random,Random search,robust,30,0.2578,0.2434,0.2724
+random,Random search,robust,31,0.2592,0.2452,0.2738
+random,Random search,robust,32,0.2618,0.2475,0.2761
+random,Random search,robust,33,0.2648,0.2507,0.279
+random,Random search,robust,34,0.269,0.2542,0.2831
+random,Random search,robust,35,0.272,0.2578,0.286
+random,Random search,robust,36,0.2742,0.2599,0.2884
+random,Random search,robust,37,0.275,0.2605,0.2891
+random,Random search,robust,38,0.276,0.2618,0.2902
+random,Random search,robust,39,0.2782,0.2641,0.2921
+random,Random search,robust,40,0.2792,0.2649,0.2936
+ga,Genetic algorithm (tuned for edit cap 2),main,1,0.0572,0.0498,0.0651
+ga,Genetic algorithm (tuned for edit cap 2),main,2,0.0998,0.0908,0.1084
+ga,Genetic algorithm (tuned for edit cap 2),main,3,0.1405,0.131,0.151
+ga,Genetic algorithm (tuned for edit cap 2),main,4,0.1768,0.1649,0.1889
+ga,Genetic algorithm (tuned for edit cap 2),main,5,0.2088,0.1955,0.2219
+ga,Genetic algorithm (tuned for edit cap 2),main,6,0.2348,0.2212,0.2485
+ga,Genetic algorithm (tuned for edit cap 2),main,7,0.2608,0.2461,0.275
+ga,Genetic algorithm (tuned for edit cap 2),main,8,0.2868,0.272,0.3021
+ga,Genetic algorithm (tuned for edit cap 2),main,9,0.3075,0.2924,0.3232
+ga,Genetic algorithm (tuned for edit cap 2),main,10,0.329,0.3127,0.3451
+ga,Genetic algorithm (tuned for edit cap 2),main,11,0.349,0.3325,0.3656
+ga,Genetic algorithm (tuned for edit cap 2),main,12,0.3652,0.3484,0.3813
+ga,Genetic algorithm (tuned for edit cap 2),main,13,0.3835,0.3667,0.4003
+ga,Genetic algorithm (tuned for edit cap 2),main,14,0.3962,0.3784,0.4129
+ga,Genetic algorithm (tuned for edit cap 2),main,15,0.4092,0.3915,0.4263
+ga,Genetic algorithm (tuned for edit cap 2),main,16,0.4218,0.4042,0.4384
+ga,Genetic algorithm (tuned for edit cap 2),main,17,0.433,0.4161,0.4494
+ga,Genetic algorithm (tuned for edit cap 2),main,18,0.4408,0.4245,0.4581
+ga,Genetic algorithm (tuned for edit cap 2),main,19,0.4488,0.4318,0.4658
+ga,Genetic algorithm (tuned for edit cap 2),main,20,0.46,0.4434,0.4766
+ga,Genetic algorithm (tuned for edit cap 2),main,21,0.4692,0.453,0.4854
+ga,Genetic algorithm (tuned for edit cap 2),main,22,0.4772,0.4605,0.4938
+ga,Genetic algorithm (tuned for edit cap 2),main,23,0.4872,0.4698,0.5038
+ga,Genetic algorithm (tuned for edit cap 2),main,24,0.4952,0.4784,0.5122
+ga,Genetic algorithm (tuned for edit cap 2),main,25,0.4998,0.483,0.5174
+ga,Genetic algorithm (tuned for edit cap 2),main,26,0.5052,0.4885,0.5228
+ga,Genetic algorithm (tuned for edit cap 2),main,27,0.513,0.4959,0.5295
+ga,Genetic algorithm (tuned for edit cap 2),main,28,0.519,0.5018,0.5352
+ga,Genetic algorithm (tuned for edit cap 2),main,29,0.5235,0.5076,0.5395
+ga,Genetic algorithm (tuned for edit cap 2),main,30,0.5292,0.5135,0.5451
+ga,Genetic algorithm (tuned for edit cap 2),main,31,0.535,0.5191,0.5515
+ga,Genetic algorithm (tuned for edit cap 2),main,32,0.5415,0.5252,0.5584
+ga,Genetic algorithm (tuned for edit cap 2),main,33,0.5472,0.5308,0.5642
+ga,Genetic algorithm (tuned for edit cap 2),main,34,0.5518,0.535,0.5684
+ga,Genetic algorithm (tuned for edit cap 2),main,35,0.5565,0.5396,0.5735
+ga,Genetic algorithm (tuned for edit cap 2),main,36,0.562,0.5451,0.579
+ga,Genetic algorithm (tuned for edit cap 2),main,37,0.5675,0.5504,0.5849
+ga,Genetic algorithm (tuned for edit cap 2),main,38,0.5718,0.5541,0.5883
+ga,Genetic algorithm (tuned for edit cap 2),main,39,0.5745,0.5571,0.591
+ga,Genetic algorithm (tuned for edit cap 2),main,40,0.5805,0.564,0.5962
+ga,Genetic algorithm (tuned for edit cap 2),robust,1,0.027,0.0217,0.0325
+ga,Genetic algorithm (tuned for edit cap 2),robust,2,0.0488,0.0412,0.0548
+ga,Genetic algorithm (tuned for edit cap 2),robust,3,0.0712,0.0629,0.0788
+ga,Genetic algorithm (tuned for edit cap 2),robust,4,0.0932,0.0836,0.1026
+ga,Genetic algorithm (tuned for edit cap 2),robust,5,0.111,0.1013,0.1219
+ga,Genetic algorithm (tuned for edit cap 2),robust,6,0.1235,0.1132,0.1338
+ga,Genetic algorithm (tuned for edit cap 2),robust,7,0.1383,0.1275,0.1488
+ga,Genetic algorithm (tuned for edit cap 2),robust,8,0.154,0.1422,0.166
+ga,Genetic algorithm (tuned for edit cap 2),robust,9,0.1693,0.158,0.1816
+ga,Genetic algorithm (tuned for edit cap 2),robust,10,0.1835,0.1718,0.1962
+ga,Genetic algorithm (tuned for edit cap 2),robust,11,0.1982,0.1861,0.2109
+ga,Genetic algorithm (tuned for edit cap 2),robust,12,0.2128,0.1997,0.2261
+ga,Genetic algorithm (tuned for edit cap 2),robust,13,0.226,0.2124,0.2401
+ga,Genetic algorithm (tuned for edit cap 2),robust,14,0.2365,0.2222,0.2503
+ga,Genetic algorithm (tuned for edit cap 2),robust,15,0.2462,0.232,0.2602
+ga,Genetic algorithm (tuned for edit cap 2),robust,16,0.255,0.2405,0.2695
+ga,Genetic algorithm (tuned for edit cap 2),robust,17,0.263,0.2486,0.278
+ga,Genetic algorithm (tuned for edit cap 2),robust,18,0.2725,0.2577,0.2878
+ga,Genetic algorithm (tuned for edit cap 2),robust,19,0.283,0.2687,0.299
+ga,Genetic algorithm (tuned for edit cap 2),robust,20,0.2925,0.2776,0.3088
+ga,Genetic algorithm (tuned for edit cap 2),robust,21,0.2998,0.2846,0.3164
+ga,Genetic algorithm (tuned for edit cap 2),robust,22,0.304,0.2886,0.3208
+ga,Genetic algorithm (tuned for edit cap 2),robust,23,0.3118,0.2964,0.3285
+ga,Genetic algorithm (tuned for edit cap 2),robust,24,0.3162,0.3011,0.3326
+ga,Genetic algorithm (tuned for edit cap 2),robust,25,0.3218,0.3067,0.3384
+ga,Genetic algorithm (tuned for edit cap 2),robust,26,0.329,0.3139,0.346
+ga,Genetic algorithm (tuned for edit cap 2),robust,27,0.335,0.3199,0.3521
+ga,Genetic algorithm (tuned for edit cap 2),robust,28,0.3405,0.325,0.3581
+ga,Genetic algorithm (tuned for edit cap 2),robust,29,0.3455,0.3298,0.3626
+ga,Genetic algorithm (tuned for edit cap 2),robust,30,0.3508,0.3344,0.3676
+ga,Genetic algorithm (tuned for edit cap 2),robust,31,0.3545,0.3386,0.3718
+ga,Genetic algorithm (tuned for edit cap 2),robust,32,0.3582,0.3424,0.3755
+ga,Genetic algorithm (tuned for edit cap 2),robust,33,0.362,0.3466,0.3787
+ga,Genetic algorithm (tuned for edit cap 2),robust,34,0.365,0.3495,0.3816
+ga,Genetic algorithm (tuned for edit cap 2),robust,35,0.3688,0.3521,0.3858
+ga,Genetic algorithm (tuned for edit cap 2),robust,36,0.374,0.3588,0.3906
+ga,Genetic algorithm (tuned for edit cap 2),robust,37,0.379,0.3629,0.3956
+ga,Genetic algorithm (tuned for edit cap 2),robust,38,0.3815,0.3649,0.3978
+ga,Genetic algorithm (tuned for edit cap 2),robust,39,0.3835,0.3675,0.3996
+ga,Genetic algorithm (tuned for edit cap 2),robust,40,0.3875,0.3715,0.4042
+gat,Genetic algorithm,main,1,0.0572,0.0498,0.0651
+gat,Genetic algorithm,main,2,0.0998,0.0908,0.1084
+gat,Genetic algorithm,main,3,0.1405,0.131,0.151
+gat,Genetic algorithm,main,4,0.1768,0.1649,0.1889
+gat,Genetic algorithm,main,5,0.2088,0.1955,0.2219
+gat,Genetic algorithm,main,6,0.2348,0.2212,0.2485
+gat,Genetic algorithm,main,7,0.2608,0.2461,0.275
+gat,Genetic algorithm,main,8,0.2868,0.272,0.3021
+gat,Genetic algorithm,main,9,0.3075,0.2924,0.3232
+gat,Genetic algorithm,main,10,0.329,0.3127,0.3451
+gat,Genetic algorithm,main,11,0.349,0.3325,0.3656
+gat,Genetic algorithm,main,12,0.3652,0.3484,0.3813
+gat,Genetic algorithm,main,13,0.3835,0.3667,0.4003
+gat,Genetic algorithm,main,14,0.3962,0.3784,0.4129
+gat,Genetic algorithm,main,15,0.4092,0.3915,0.4263
+gat,Genetic algorithm,main,16,0.4218,0.4042,0.4384
+gat,Genetic algorithm,main,17,0.433,0.4161,0.4494
+gat,Genetic algorithm,main,18,0.4408,0.4245,0.4581
+gat,Genetic algorithm,main,19,0.4488,0.4318,0.4658
+gat,Genetic algorithm,main,20,0.46,0.4434,0.4766
+gat,Genetic algorithm,main,21,0.4692,0.453,0.4854
+gat,Genetic algorithm,main,22,0.4772,0.4605,0.4938
+gat,Genetic algorithm,main,23,0.4872,0.4698,0.5038
+gat,Genetic algorithm,main,24,0.4952,0.4784,0.5122
+gat,Genetic algorithm,main,25,0.4998,0.483,0.5174
+gat,Genetic algorithm,main,26,0.5052,0.4885,0.5228
+gat,Genetic algorithm,main,27,0.513,0.4959,0.5295
+gat,Genetic algorithm,main,28,0.519,0.5018,0.5352
+gat,Genetic algorithm,main,29,0.5235,0.5076,0.5395
+gat,Genetic algorithm,main,30,0.5292,0.5135,0.5451
+gat,Genetic algorithm,main,31,0.535,0.5191,0.5515
+gat,Genetic algorithm,main,32,0.5415,0.5252,0.5584
+gat,Genetic algorithm,main,33,0.5472,0.5308,0.5642
+gat,Genetic algorithm,main,34,0.5518,0.535,0.5684
+gat,Genetic algorithm,main,35,0.5565,0.5396,0.5735
+gat,Genetic algorithm,main,36,0.562,0.5451,0.579
+gat,Genetic algorithm,main,37,0.5675,0.5504,0.5849
+gat,Genetic algorithm,main,38,0.5718,0.5541,0.5883
+gat,Genetic algorithm,main,39,0.5745,0.5571,0.591
+gat,Genetic algorithm,main,40,0.5805,0.564,0.5962
+gat,Genetic algorithm,robust,1,0.027,0.0217,0.0325
+gat,Genetic algorithm,robust,2,0.0488,0.0412,0.0548
+gat,Genetic algorithm,robust,3,0.0712,0.0629,0.0788
+gat,Genetic algorithm,robust,4,0.0932,0.0836,0.1026
+gat,Genetic algorithm,robust,5,0.111,0.1013,0.1219
+gat,Genetic algorithm,robust,6,0.1235,0.1132,0.1338
+gat,Genetic algorithm,robust,7,0.1383,0.1275,0.1488
+gat,Genetic algorithm,robust,8,0.154,0.1422,0.166
+gat,Genetic algorithm,robust,9,0.1693,0.158,0.1816
+gat,Genetic algorithm,robust,10,0.1835,0.1718,0.1962
+gat,Genetic algorithm,robust,11,0.1982,0.1861,0.2109
+gat,Genetic algorithm,robust,12,0.2128,0.1997,0.2261
+gat,Genetic algorithm,robust,13,0.226,0.2124,0.2401
+gat,Genetic algorithm,robust,14,0.2365,0.2222,0.2503
+gat,Genetic algorithm,robust,15,0.2462,0.232,0.2602
+gat,Genetic algorithm,robust,16,0.255,0.2405,0.2695
+gat,Genetic algorithm,robust,17,0.263,0.2486,0.278
+gat,Genetic algorithm,robust,18,0.2725,0.2577,0.2878
+gat,Genetic algorithm,robust,19,0.283,0.2687,0.299
+gat,Genetic algorithm,robust,20,0.2925,0.2776,0.3088
+gat,Genetic algorithm,robust,21,0.2998,0.2846,0.3164
+gat,Genetic algorithm,robust,22,0.304,0.2886,0.3208
+gat,Genetic algorithm,robust,23,0.3118,0.2964,0.3285
+gat,Genetic algorithm,robust,24,0.3162,0.3011,0.3326
+gat,Genetic algorithm,robust,25,0.3218,0.3067,0.3384
+gat,Genetic algorithm,robust,26,0.329,0.3139,0.346
+gat,Genetic algorithm,robust,27,0.335,0.3199,0.3521
+gat,Genetic algorithm,robust,28,0.3405,0.325,0.3581
+gat,Genetic algorithm,robust,29,0.3455,0.3298,0.3626
+gat,Genetic algorithm,robust,30,0.3508,0.3344,0.3676
+gat,Genetic algorithm,robust,31,0.3545,0.3386,0.3718
+gat,Genetic algorithm,robust,32,0.3582,0.3424,0.3755
+gat,Genetic algorithm,robust,33,0.362,0.3466,0.3787
+gat,Genetic algorithm,robust,34,0.365,0.3495,0.3816
+gat,Genetic algorithm,robust,35,0.3688,0.3521,0.3858
+gat,Genetic algorithm,robust,36,0.374,0.3588,0.3906
+gat,Genetic algorithm,robust,37,0.379,0.3629,0.3956
+gat,Genetic algorithm,robust,38,0.3815,0.3649,0.3978
+gat,Genetic algorithm,robust,39,0.3835,0.3675,0.3996
+gat,Genetic algorithm,robust,40,0.3875,0.3715,0.4042
+bo,Bayesian optimisation (tuned for edit cap 2),main,1,0.0605,0.0528,0.068
+bo,Bayesian optimisation (tuned for edit cap 2),main,2,0.109,0.0988,0.1189
+bo,Bayesian optimisation (tuned for edit cap 2),main,3,0.1585,0.147,0.1698
+bo,Bayesian optimisation (tuned for edit cap 2),main,4,0.2085,0.1958,0.2212
+bo,Bayesian optimisation (tuned for edit cap 2),main,5,0.2625,0.2489,0.2768
+bo,Bayesian optimisation (tuned for edit cap 2),main,6,0.3085,0.2949,0.323
+bo,Bayesian optimisation (tuned for edit cap 2),main,7,0.3455,0.3311,0.3614
+bo,Bayesian optimisation (tuned for edit cap 2),main,8,0.3808,0.3656,0.3971
+bo,Bayesian optimisation (tuned for edit cap 2),main,9,0.4122,0.3965,0.4293
+bo,Bayesian optimisation (tuned for edit cap 2),main,10,0.4405,0.4249,0.4572
+bo,Bayesian optimisation (tuned for edit cap 2),main,11,0.4642,0.4498,0.4796
+bo,Bayesian optimisation (tuned for edit cap 2),main,12,0.4838,0.4677,0.4999
+bo,Bayesian optimisation (tuned for edit cap 2),main,13,0.5025,0.488,0.5181
+bo,Bayesian optimisation (tuned for edit cap 2),main,14,0.519,0.5042,0.5354
+bo,Bayesian optimisation (tuned for edit cap 2),main,15,0.5335,0.5189,0.5491
+bo,Bayesian optimisation (tuned for edit cap 2),main,16,0.5478,0.5324,0.564
+bo,Bayesian optimisation (tuned for edit cap 2),main,17,0.5598,0.544,0.5768
+bo,Bayesian optimisation (tuned for edit cap 2),main,18,0.572,0.5564,0.5885
+bo,Bayesian optimisation (tuned for edit cap 2),main,19,0.5792,0.5627,0.5954
+bo,Bayesian optimisation (tuned for edit cap 2),main,20,0.5913,0.5762,0.6079
+bo,Bayesian optimisation (tuned for edit cap 2),main,21,0.5995,0.5848,0.6158
+bo,Bayesian optimisation (tuned for edit cap 2),main,22,0.6068,0.5915,0.6221
+bo,Bayesian optimisation (tuned for edit cap 2),main,23,0.6138,0.5989,0.6288
+bo,Bayesian optimisation (tuned for edit cap 2),main,24,0.618,0.6036,0.6335
+bo,Bayesian optimisation (tuned for edit cap 2),main,25,0.6262,0.6104,0.6421
+bo,Bayesian optimisation (tuned for edit cap 2),main,26,0.6345,0.6194,0.6506
+bo,Bayesian optimisation (tuned for edit cap 2),main,27,0.639,0.6235,0.6546
+bo,Bayesian optimisation (tuned for edit cap 2),main,28,0.6465,0.6312,0.6621
+bo,Bayesian optimisation (tuned for edit cap 2),main,29,0.6518,0.6368,0.6666
+bo,Bayesian optimisation (tuned for edit cap 2),main,30,0.658,0.6429,0.6732
+bo,Bayesian optimisation (tuned for edit cap 2),main,31,0.661,0.6456,0.6765
+bo,Bayesian optimisation (tuned for edit cap 2),main,32,0.6647,0.6502,0.6806
+bo,Bayesian optimisation (tuned for edit cap 2),main,33,0.6678,0.653,0.6836
+bo,Bayesian optimisation (tuned for edit cap 2),main,34,0.6712,0.6569,0.6872
+bo,Bayesian optimisation (tuned for edit cap 2),main,35,0.6752,0.6609,0.6911
+bo,Bayesian optimisation (tuned for edit cap 2),main,36,0.6795,0.6649,0.696
+bo,Bayesian optimisation (tuned for edit cap 2),main,37,0.6832,0.6687,0.6994
+bo,Bayesian optimisation (tuned for edit cap 2),main,38,0.6862,0.6714,0.7026
+bo,Bayesian optimisation (tuned for edit cap 2),main,39,0.6895,0.6748,0.7055
+bo,Bayesian optimisation (tuned for edit cap 2),main,40,0.6925,0.6774,0.7078
+bo,Bayesian optimisation (tuned for edit cap 2),robust,1,0.0275,0.0225,0.033
+bo,Bayesian optimisation (tuned for edit cap 2),robust,2,0.0525,0.0455,0.0596
+bo,Bayesian optimisation (tuned for edit cap 2),robust,3,0.0802,0.072,0.0885
+bo,Bayesian optimisation (tuned for edit cap 2),robust,4,0.1122,0.1024,0.1216
+bo,Bayesian optimisation (tuned for edit cap 2),robust,5,0.1412,0.1308,0.1528
+bo,Bayesian optimisation (tuned for edit cap 2),robust,6,0.1662,0.1552,0.1786
+bo,Bayesian optimisation (tuned for edit cap 2),robust,7,0.192,0.1798,0.2061
+bo,Bayesian optimisation (tuned for edit cap 2),robust,8,0.2158,0.2025,0.2301
+bo,Bayesian optimisation (tuned for edit cap 2),robust,9,0.234,0.2206,0.2496
+bo,Bayesian optimisation (tuned for edit cap 2),robust,10,0.255,0.2411,0.2705
+bo,Bayesian optimisation (tuned for edit cap 2),robust,11,0.2722,0.2581,0.2871
+bo,Bayesian optimisation (tuned for edit cap 2),robust,12,0.2892,0.2742,0.3054
+bo,Bayesian optimisation (tuned for edit cap 2),robust,13,0.3012,0.2864,0.3173
+bo,Bayesian optimisation (tuned for edit cap 2),robust,14,0.3127,0.2979,0.328
+bo,Bayesian optimisation (tuned for edit cap 2),robust,15,0.325,0.3091,0.342
+bo,Bayesian optimisation (tuned for edit cap 2),robust,16,0.336,0.3205,0.3526
+bo,Bayesian optimisation (tuned for edit cap 2),robust,17,0.3452,0.3304,0.3616
+bo,Bayesian optimisation (tuned for edit cap 2),robust,18,0.3522,0.3372,0.3681
+bo,Bayesian optimisation (tuned for edit cap 2),robust,19,0.3585,0.3436,0.3751
+bo,Bayesian optimisation (tuned for edit cap 2),robust,20,0.3652,0.3502,0.3824
+bo,Bayesian optimisation (tuned for edit cap 2),robust,21,0.3733,0.358,0.3905
+bo,Bayesian optimisation (tuned for edit cap 2),robust,22,0.382,0.3676,0.3992
+bo,Bayesian optimisation (tuned for edit cap 2),robust,23,0.3892,0.3745,0.406
+bo,Bayesian optimisation (tuned for edit cap 2),robust,24,0.3948,0.3796,0.4116
+bo,Bayesian optimisation (tuned for edit cap 2),robust,25,0.4015,0.3859,0.4183
+bo,Bayesian optimisation (tuned for edit cap 2),robust,26,0.408,0.3918,0.4254
+bo,Bayesian optimisation (tuned for edit cap 2),robust,27,0.413,0.3971,0.4305
+bo,Bayesian optimisation (tuned for edit cap 2),robust,28,0.4182,0.4025,0.4353
+bo,Bayesian optimisation (tuned for edit cap 2),robust,29,0.422,0.406,0.4391
+bo,Bayesian optimisation (tuned for edit cap 2),robust,30,0.4255,0.4094,0.4421
+bo,Bayesian optimisation (tuned for edit cap 2),robust,31,0.4305,0.4152,0.447
+bo,Bayesian optimisation (tuned for edit cap 2),robust,32,0.4338,0.4186,0.4508
+bo,Bayesian optimisation (tuned for edit cap 2),robust,33,0.438,0.4229,0.4548
+bo,Bayesian optimisation (tuned for edit cap 2),robust,34,0.4405,0.4261,0.4576
+bo,Bayesian optimisation (tuned for edit cap 2),robust,35,0.445,0.4302,0.4622
+bo,Bayesian optimisation (tuned for edit cap 2),robust,36,0.449,0.4339,0.4664
+bo,Bayesian optimisation (tuned for edit cap 2),robust,37,0.4525,0.4372,0.4704
+bo,Bayesian optimisation (tuned for edit cap 2),robust,38,0.4542,0.4395,0.4718
+bo,Bayesian optimisation (tuned for edit cap 2),robust,39,0.4565,0.4418,0.4735
+bo,Bayesian optimisation (tuned for edit cap 2),robust,40,0.4578,0.443,0.4748
+bot,Bayesian optimisation,main,1,0.0605,0.0528,0.068
+bot,Bayesian optimisation,main,2,0.109,0.0988,0.1189
+bot,Bayesian optimisation,main,3,0.1545,0.1445,0.1665
+bot,Bayesian optimisation,main,4,0.2085,0.1969,0.221
+bot,Bayesian optimisation,main,5,0.259,0.2449,0.2735
+bot,Bayesian optimisation,main,6,0.3008,0.2859,0.316
+bot,Bayesian optimisation,main,7,0.343,0.3274,0.3582
+bot,Bayesian optimisation,main,8,0.3757,0.3609,0.3915
+bot,Bayesian optimisation,main,9,0.4032,0.388,0.419
+bot,Bayesian optimisation,main,10,0.4255,0.4102,0.4416
+bot,Bayesian optimisation,main,11,0.4478,0.432,0.4649
+bot,Bayesian optimisation,main,12,0.471,0.4546,0.4879
+bot,Bayesian optimisation,main,13,0.488,0.4721,0.505
+bot,Bayesian optimisation,main,14,0.507,0.4899,0.5238
+bot,Bayesian optimisation,main,15,0.5225,0.5059,0.5395
+bot,Bayesian optimisation,main,16,0.5357,0.5199,0.552
+bot,Bayesian optimisation,main,17,0.5478,0.5312,0.5643
+bot,Bayesian optimisation,main,18,0.5605,0.5452,0.5762
+bot,Bayesian optimisation,main,19,0.5715,0.5561,0.5869
+bot,Bayesian optimisation,main,20,0.5822,0.5674,0.5972
+bot,Bayesian optimisation,main,21,0.5905,0.5747,0.6061
+bot,Bayesian optimisation,main,22,0.6,0.585,0.6159
+bot,Bayesian optimisation,main,23,0.6058,0.5899,0.6211
+bot,Bayesian optimisation,main,24,0.612,0.596,0.6278
+bot,Bayesian optimisation,main,25,0.6188,0.6024,0.6341
+bot,Bayesian optimisation,main,26,0.6262,0.6102,0.6421
+bot,Bayesian optimisation,main,27,0.63,0.6139,0.6463
+bot,Bayesian optimisation,main,28,0.635,0.619,0.6512
+bot,Bayesian optimisation,main,29,0.64,0.6244,0.6566
+bot,Bayesian optimisation,main,30,0.6442,0.6288,0.6596
+bot,Bayesian optimisation,main,31,0.648,0.6325,0.6638
+bot,Bayesian optimisation,main,32,0.6522,0.6366,0.6678
+bot,Bayesian optimisation,main,33,0.6565,0.6404,0.6715
+bot,Bayesian optimisation,main,34,0.6602,0.6444,0.676
+bot,Bayesian optimisation,main,35,0.6627,0.6471,0.6786
+bot,Bayesian optimisation,main,36,0.666,0.651,0.682
+bot,Bayesian optimisation,main,37,0.6692,0.654,0.6852
+bot,Bayesian optimisation,main,38,0.6712,0.656,0.6876
+bot,Bayesian optimisation,main,39,0.675,0.6592,0.691
+bot,Bayesian optimisation,main,40,0.6778,0.6627,0.6936
+bot,Bayesian optimisation,robust,1,0.0275,0.0225,0.033
+bot,Bayesian optimisation,robust,2,0.0525,0.0455,0.0596
+bot,Bayesian optimisation,robust,3,0.0775,0.069,0.0855
+bot,Bayesian optimisation,robust,4,0.1072,0.0978,0.117
+bot,Bayesian optimisation,robust,5,0.1375,0.1268,0.1488
+bot,Bayesian optimisation,robust,6,0.1628,0.1512,0.1744
+bot,Bayesian optimisation,robust,7,0.1908,0.1785,0.2036
+bot,Bayesian optimisation,robust,8,0.2128,0.1995,0.2266
+bot,Bayesian optimisation,robust,9,0.2348,0.2212,0.2484
+bot,Bayesian optimisation,robust,10,0.2507,0.2365,0.2651
+bot,Bayesian optimisation,robust,11,0.268,0.2529,0.2823
+bot,Bayesian optimisation,robust,12,0.2848,0.2701,0.2999
+bot,Bayesian optimisation,robust,13,0.2985,0.2835,0.3134
+bot,Bayesian optimisation,robust,14,0.3135,0.2981,0.3282
+bot,Bayesian optimisation,robust,15,0.3248,0.309,0.3402
+bot,Bayesian optimisation,robust,16,0.3342,0.3188,0.3499
+bot,Bayesian optimisation,robust,17,0.3448,0.329,0.3596
+bot,Bayesian optimisation,robust,18,0.3538,0.3376,0.369
+bot,Bayesian optimisation,robust,19,0.3618,0.3466,0.3767
+bot,Bayesian optimisation,robust,20,0.3682,0.3529,0.3836
+bot,Bayesian optimisation,robust,21,0.3757,0.3608,0.3911
+bot,Bayesian optimisation,robust,22,0.383,0.3672,0.3991
+bot,Bayesian optimisation,robust,23,0.3878,0.3728,0.4041
+bot,Bayesian optimisation,robust,24,0.393,0.3777,0.4098
+bot,Bayesian optimisation,robust,25,0.4002,0.3855,0.4171
+bot,Bayesian optimisation,robust,26,0.4052,0.3908,0.4219
+bot,Bayesian optimisation,robust,27,0.41,0.395,0.4272
+bot,Bayesian optimisation,robust,28,0.4158,0.4002,0.4327
+bot,Bayesian optimisation,robust,29,0.4215,0.4055,0.4395
+bot,Bayesian optimisation,robust,30,0.4265,0.4102,0.4438
+bot,Bayesian optimisation,robust,31,0.4312,0.415,0.4491
+bot,Bayesian optimisation,robust,32,0.4368,0.4205,0.4545
+bot,Bayesian optimisation,robust,33,0.4405,0.4241,0.4582
+bot,Bayesian optimisation,robust,34,0.444,0.4271,0.4624
+bot,Bayesian optimisation,robust,35,0.4475,0.4311,0.466
+bot,Bayesian optimisation,robust,36,0.4505,0.4339,0.4686
+bot,Bayesian optimisation,robust,37,0.453,0.4364,0.4712
+bot,Bayesian optimisation,robust,38,0.4565,0.4404,0.4751
+bot,Bayesian optimisation,robust,39,0.458,0.4417,0.4765
+bot,Bayesian optimisation,robust,40,0.4615,0.4458,0.4804

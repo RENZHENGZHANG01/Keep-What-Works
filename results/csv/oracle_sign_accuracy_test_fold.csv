@@ -1,0 +1,28 @@
+oracle,property,size_of_true_change,share_with_correct_sign,n_pairs
+partner (transformer A),Tg,<1 scale unit,0.788,2827
+partner (transformer A),Tg,1-3 scale units,0.975,4275
+partner (transformer A),Tg,>3 scale units,1.000,7495
+partner (transformer A),Egc,<1 scale unit,0.823,3069
+partner (transformer A),Egc,1-3 scale units,0.983,4100
+partner (transformer A),Egc,>3 scale units,0.999,7428
+partner (transformer A),Eea,<1 scale unit,0.806,3034
+partner (transformer A),Eea,1-3 scale units,0.987,4524
+partner (transformer A),Eea,>3 scale units,1.000,7039
+audit (transformer B),Tg,<1 scale unit,0.794,2827
+audit (transformer B),Tg,1-3 scale units,0.984,4275
+audit (transformer B),Tg,>3 scale units,1.000,7495
+audit (transformer B),Egc,<1 scale unit,0.815,3069
+audit (transformer B),Egc,1-3 scale units,0.984,4100
+audit (transformer B),Egc,>3 scale units,1.000,7428
+audit (transformer B),Eea,<1 scale unit,0.788,3034
+audit (transformer B),Eea,1-3 scale units,0.989,4524
+audit (transformer B),Eea,>3 scale units,1.000,7039
+"main (polyBERT, 3 heads)",Tg,<1 scale unit,0.857,2827
+"main (polyBERT, 3 heads)",Tg,1-3 scale units,0.999,4275
+"main (polyBERT, 3 heads)",Tg,>3 scale units,1.000,7495
+"main (polyBERT, 3 heads)",Egc,<1 scale unit,0.920,3069
+"main (polyBERT, 3 heads)",Egc,1-3 scale units,0.999,4100
+"main (polyBERT, 3 heads)",Egc,>3 scale units,1.000,7428
+"main (polyBERT, 3 heads)",Eea,<1 scale unit,0.918,3034
+"main (polyBERT, 3 heads)",Eea,1-3 scale units,1.000,4524
+"main (polyBERT, 3 heads)",Eea,>3 scale units,1.000,7039

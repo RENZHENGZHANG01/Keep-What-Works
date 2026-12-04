@@ -1,0 +1,18 @@
+{
+ "ga": {
+  "P": 3,
+  "p_two": 0.5,
+  "p_cx": 0.0,
+  "p_mut": 0.5
+ },
+ "bo_ps": {
+  "w1": 1.0,
+  "w2": 10.0,
+  "l1": 8.0,
+  "l2": 16.0,
+  "sf2": 0.25,
+  "noise": 0.01,
+  "n0": 2
+ },
+ "_note": "hyper-parameters of the search baselines for edit caps K=2 and K=3 (tuned for two-edit chains on validation tasks)"
+}

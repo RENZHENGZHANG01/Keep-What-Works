@@ -1,0 +1,18 @@
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing,patterns}
+\definecolor{qb}{HTML}{2A78D6}\definecolor{gt}{HTML}{1B8A7A}\definecolor{rg}{HTML}{8F8B83}
+\definecolor{ga}{HTML}{C0843A}\definecolor{bo}{HTML}{6A45AD}\definecolor{cl}{HTML}{E8612C}
+\definecolor{ink}{HTML}{0B0B0B}\definecolor{ink2}{HTML}{52514E}\definecolor{mut}{HTML}{898781}
+\definecolor{qbl}{HTML}{BCD3F2}
+\tikzset{every picture/.style={x=1in,y=1in,font=\fontsize{6.4}{7.4}\selectfont,line cap=round,line join=round},
+ frame/.style={draw=ink,line width=.6pt,rounded corners=2.5pt,fill=white},
+ box/.style={draw=ink2,line width=.6pt,rounded corners=1.5pt,fill=white,inner sep=2pt,align=center},
+ arr/.style={-{Stealth[length=3.2pt,width=2.6pt]},line width=.8pt,draw=ink2},
+ arrb/.style={-{Stealth[length=3.2pt,width=2.6pt]},line width=.9pt,draw=qb},
+ thin/.style={line width=.5pt,draw=ink2}}
+% \hexa{x}{y}{r}: ring sketch
+\newcommand{\hexa}[4][ink]{\draw[#1,line width=.55pt] ({#2+#4},{#3}) \foreach \a in {60,120,...,360}{ -- ({#2+#4*cos(\a)},{#3+#4*sin(\a)})};\draw[#1,line width=.4pt] ({#2+.58*#4},{#3}) arc (0:360:{.58*#4});}
+\newcommand{\dotn}[4][qb]{\fill[#1] (#2,#3) circle (#4);}
